@@ -1,0 +1,4748 @@
+{
+  "base_date": "2026-12-20",
+  "updated_at": "2026-12-20 20:24 갱신",
+  "scanned_count": 2631,
+  "items": [
+    {
+      "code": "032190",
+      "name": "다우데이타",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 24750,
+      "open": 22200,
+      "chg_pct": 28.44,
+      "vol_ratio": 34.3,
+      "rsi": 80.9,
+      "rise_from_bottom": 68.6,
+      "ma20": 18042,
+      "ma60": 17533,
+      "ma120": 18329,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "012210",
+      "name": "삼미금속",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 8530,
+      "open": 7260,
+      "chg_pct": 17.17,
+      "vol_ratio": 29.2,
+      "rsi": 65.5,
+      "rise_from_bottom": 112.2,
+      "ma20": 6800,
+      "ma60": 8259,
+      "ma120": 8074,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "051780",
+      "name": "큐로홀딩스",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 2630,
+      "open": 2300,
+      "chg_pct": 13.36,
+      "vol_ratio": 16.3,
+      "rsi": 71.6,
+      "rise_from_bottom": 57.4,
+      "ma20": 1997,
+      "ma60": 2140,
+      "ma120": 2451,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "464280",
+      "name": "티디에스팜",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 5140,
+      "open": 4470,
+      "chg_pct": 15.77,
+      "vol_ratio": 9.5,
+      "rsi": 76.0,
+      "rise_from_bottom": 63.4,
+      "ma20": 3951,
+      "ma60": 4495,
+      "ma120": 5092,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "046120",
+      "name": "오르비텍",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 4670,
+      "open": 3705,
+      "chg_pct": 25.71,
+      "vol_ratio": 9.4,
+      "rsi": 72.4,
+      "rise_from_bottom": 85.0,
+      "ma20": 3408,
+      "ma60": 3785,
+      "ma120": 4341,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "023590",
+      "name": "다우기술",
+      "market": "코스피",
+      "grade": "A 완전통과",
+      "close": 38700,
+      "open": 38000,
+      "chg_pct": 4.45,
+      "vol_ratio": 8.4,
+      "rsi": 67.8,
+      "rise_from_bottom": 40.7,
+      "ma20": 33512,
+      "ma60": 33544,
+      "ma120": 35699,
+      "tags": [
+        "여름초입",
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "115440",
+      "name": "우리넷",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 13890,
+      "open": 11810,
+      "chg_pct": 20.47,
+      "vol_ratio": 8.4,
+      "rsi": 71.7,
+      "rise_from_bottom": 162.6,
+      "ma20": 10020,
+      "ma60": 9364,
+      "ma120": 8407,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "005320",
+      "name": "온타이드",
+      "market": "코스피",
+      "grade": "A 완전통과",
+      "close": 1114,
+      "open": 930,
+      "chg_pct": 20.69,
+      "vol_ratio": 8.2,
+      "rsi": 59.1,
+      "rise_from_bottom": 0.0,
+      "ma20": 990,
+      "ma60": 1199,
+      "ma120": 1047,
+      "tags": [
+        "여름초입",
+        "120선돌파"
+      ]
+    },
+    {
+      "code": "297890",
+      "name": "HB솔루션",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 1712,
+      "open": 1510,
+      "chg_pct": 12.41,
+      "vol_ratio": 8.0,
+      "rsi": 66.9,
+      "rise_from_bottom": 43.3,
+      "ma20": 1485,
+      "ma60": 1458,
+      "ma120": 1573,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파"
+      ]
+    },
+    {
+      "code": "024090",
+      "name": "디씨엠",
+      "market": "코스피",
+      "grade": "A 완전통과",
+      "close": 13210,
+      "open": 12330,
+      "chg_pct": 4.92,
+      "vol_ratio": 7.0,
+      "rsi": 71.2,
+      "rise_from_bottom": 28.1,
+      "ma20": 12430,
+      "ma60": 12086,
+      "ma120": 11652,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "371950",
+      "name": "풍원정밀",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 3910,
+      "open": 3460,
+      "chg_pct": 13.83,
+      "vol_ratio": 6.9,
+      "rsi": 67.7,
+      "rise_from_bottom": 111.4,
+      "ma20": 3148,
+      "ma60": 2908,
+      "ma120": 3788,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "062970",
+      "name": "한국첨단소재",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 2675,
+      "open": 2540,
+      "chg_pct": 16.56,
+      "vol_ratio": 6.5,
+      "rsi": 58.6,
+      "rise_from_bottom": 0.0,
+      "ma20": 2338,
+      "ma60": 2382,
+      "ma120": 2398,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파"
+      ]
+    },
+    {
+      "code": "056360",
+      "name": "코위버",
+      "market": "코스닥",
+      "grade": "A 완전통과",
+      "close": 8850,
+      "open": 7550,
+      "chg_pct": 18.16,
+      "vol_ratio": 5.1,
+      "rsi": 66.8,
+      "rise_from_bottom": 117.2,
+      "ma20": 6682,
+      "ma60": 5832,
+      "ma120": 5591,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "136540",
+      "name": "윈스테크넷",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 25200,
+      "open": 23500,
+      "chg_pct": 3.7,
+      "vol_ratio": 4.4,
+      "rsi": 76.1,
+      "rise_from_bottom": 155.3,
+      "ma20": 16384,
+      "ma60": 12981,
+      "ma120": 11751,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "382150",
+      "name": "온코크로스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3660,
+      "open": 3380,
+      "chg_pct": 10.08,
+      "vol_ratio": 4.3,
+      "rsi": 65.7,
+      "rise_from_bottom": 63.8,
+      "ma20": 3182,
+      "ma60": 3198,
+      "ma120": 3318,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "120선돌파"
+      ]
+    },
+    {
+      "code": "389030",
+      "name": "지니너스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2205,
+      "open": 1900,
+      "chg_pct": 17.29,
+      "vol_ratio": 4.0,
+      "rsi": 71.4,
+      "rise_from_bottom": 120.9,
+      "ma20": 1601,
+      "ma60": 1575,
+      "ma120": 1821,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "052460",
+      "name": "아이크래프트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 10140,
+      "open": 8950,
+      "chg_pct": 13.68,
+      "vol_ratio": 3.9,
+      "rsi": 76.9,
+      "rise_from_bottom": 350.7,
+      "ma20": 7699,
+      "ma60": 6705,
+      "ma120": 5808,
+      "tags": [
+        "여름초입",
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "338220",
+      "name": "뷰노",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 8000,
+      "open": 7450,
+      "chg_pct": 11.89,
+      "vol_ratio": 3.9,
+      "rsi": 64.5,
+      "rise_from_bottom": 88.9,
+      "ma20": 6788,
+      "ma60": 6688,
+      "ma120": 6800,
+      "tags": [
+        "여름초입",
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "192080",
+      "name": "더블유게임즈",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 63300,
+      "open": 60000,
+      "chg_pct": 4.8,
+      "vol_ratio": 3.6,
+      "rsi": 65.2,
+      "rise_from_bottom": 34.7,
+      "ma20": 57945,
+      "ma60": 56975,
+      "ma120": 58575,
+      "tags": [
+        "여름초입",
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "021040",
+      "name": "대호특수강",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2320,
+      "open": 2440,
+      "chg_pct": 1.53,
+      "vol_ratio": 317.6,
+      "rsi": 89.4,
+      "rise_from_bottom": 0.0,
+      "ma20": 1814,
+      "ma60": 1850,
+      "ma120": 1862,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "021045",
+      "name": "대호특수강우",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4390,
+      "open": 4390,
+      "chg_pct": 29.88,
+      "vol_ratio": 201.9,
+      "rsi": 82.7,
+      "rise_from_bottom": 0.0,
+      "ma20": 2728,
+      "ma60": 3282,
+      "ma120": 4045,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "461030",
+      "name": "아이엠비디엑스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2740,
+      "open": 2350,
+      "chg_pct": 26.56,
+      "vol_ratio": 28.0,
+      "rsi": 69.8,
+      "rise_from_bottom": 43.5,
+      "ma20": 2224,
+      "ma60": 2453,
+      "ma120": 2775,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "384470",
+      "name": "코어라인소프트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2290,
+      "open": 2080,
+      "chg_pct": 10.36,
+      "vol_ratio": 22.7,
+      "rsi": 64.2,
+      "rise_from_bottom": 25.8,
+      "ma20": 2056,
+      "ma60": 2210,
+      "ma120": 2469,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "122350",
+      "name": "삼기",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2265,
+      "open": 2230,
+      "chg_pct": 4.62,
+      "vol_ratio": 20.5,
+      "rsi": 83.6,
+      "rise_from_bottom": 170.9,
+      "ma20": 1572,
+      "ma60": 1526,
+      "ma120": 1588,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "007570",
+      "name": "일양약품",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 6980,
+      "open": 6430,
+      "chg_pct": 10.79,
+      "vol_ratio": 19.3,
+      "rsi": 61.8,
+      "rise_from_bottom": 17.3,
+      "ma20": 6400,
+      "ma60": 6939,
+      "ma120": 7620,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "389020",
+      "name": "자람테크놀로지",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 12590,
+      "open": 11480,
+      "chg_pct": 9.67,
+      "vol_ratio": 12.4,
+      "rsi": 64.1,
+      "rise_from_bottom": 46.4,
+      "ma20": 10778,
+      "ma60": 11771,
+      "ma120": 16290,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "424960",
+      "name": "스마트레이더시스템",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3905,
+      "open": 4000,
+      "chg_pct": 0.13,
+      "vol_ratio": 11.0,
+      "rsi": 77.7,
+      "rise_from_bottom": 107.9,
+      "ma20": 2748,
+      "ma60": 3019,
+      "ma120": 3405,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "100700",
+      "name": "세운메디칼",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2575,
+      "open": 2440,
+      "chg_pct": 5.53,
+      "vol_ratio": 9.1,
+      "rsi": 78.6,
+      "rise_from_bottom": 25.6,
+      "ma20": 2285,
+      "ma60": 2280,
+      "ma120": 2311,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "033240",
+      "name": "자화전자",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 23600,
+      "open": 24550,
+      "chg_pct": 9.77,
+      "vol_ratio": 7.7,
+      "rsi": 73.2,
+      "rise_from_bottom": 91.4,
+      "ma20": 16556,
+      "ma60": 19353,
+      "ma120": 23165,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "032850",
+      "name": "비트컴퓨터",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4875,
+      "open": 4660,
+      "chg_pct": 5.98,
+      "vol_ratio": 7.6,
+      "rsi": 82.2,
+      "rise_from_bottom": 43.0,
+      "ma20": 4095,
+      "ma60": 3972,
+      "ma120": 3974,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "008970",
+      "name": "KBI동양철관",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 1454,
+      "open": 1404,
+      "chg_pct": 3.41,
+      "vol_ratio": 7.2,
+      "rsi": 71.1,
+      "rise_from_bottom": 63.4,
+      "ma20": 1114,
+      "ma60": 1192,
+      "ma120": 1158,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "032620",
+      "name": "GC메디아이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4300,
+      "open": 4105,
+      "chg_pct": 4.24,
+      "vol_ratio": 6.8,
+      "rsi": 87.0,
+      "rise_from_bottom": 63.5,
+      "ma20": 3115,
+      "ma60": 3042,
+      "ma120": 3016,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "236810",
+      "name": "엔비티",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2070,
+      "open": 1984,
+      "chg_pct": 5.5,
+      "vol_ratio": 6.0,
+      "rsi": 80.2,
+      "rise_from_bottom": 129.7,
+      "ma20": 1780,
+      "ma60": 1605,
+      "ma120": 1487,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "460930",
+      "name": "현대힘스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 11430,
+      "open": 10610,
+      "chg_pct": 7.42,
+      "vol_ratio": 5.1,
+      "rsi": 68.2,
+      "rise_from_bottom": 39.4,
+      "ma20": 9673,
+      "ma60": 10434,
+      "ma120": 11878,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "049480",
+      "name": "오픈베이스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2885,
+      "open": 2585,
+      "chg_pct": 9.07,
+      "vol_ratio": 4.0,
+      "rsi": 73.0,
+      "rise_from_bottom": 89.7,
+      "ma20": 2307,
+      "ma60": 2010,
+      "ma120": 1938,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "189690",
+      "name": "포시에스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1647,
+      "open": 1663,
+      "chg_pct": -0.24,
+      "vol_ratio": 3.6,
+      "rsi": 72.0,
+      "rise_from_bottom": 21.5,
+      "ma20": 1564,
+      "ma60": 1514,
+      "ma120": 1541,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "100250",
+      "name": "진양홀딩스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 3320,
+      "open": 3270,
+      "chg_pct": 1.07,
+      "vol_ratio": 3.2,
+      "rsi": 78.8,
+      "rise_from_bottom": 19.0,
+      "ma20": 2980,
+      "ma60": 2991,
+      "ma120": 3022,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "002810",
+      "name": "삼영무역",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 22400,
+      "open": 21450,
+      "chg_pct": 6.41,
+      "vol_ratio": 2.9,
+      "rsi": 68.8,
+      "rise_from_bottom": 48.7,
+      "ma20": 20602,
+      "ma60": 20599,
+      "ma120": 21136,
+      "tags": [
+        "주봉돌파",
+        "120선돌파"
+      ]
+    },
+    {
+      "code": "005745",
+      "name": "크라운해태홀딩스우",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 7590,
+      "open": 7640,
+      "chg_pct": -7.55,
+      "vol_ratio": 2.9,
+      "rsi": 74.3,
+      "rise_from_bottom": 74.9,
+      "ma20": 5333,
+      "ma60": 5075,
+      "ma120": 5162,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "397030",
+      "name": "에이프릴바이오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 18690,
+      "open": 16610,
+      "chg_pct": 13.96,
+      "vol_ratio": 2.8,
+      "rsi": 64.7,
+      "rise_from_bottom": 81.3,
+      "ma20": 15733,
+      "ma60": 14334,
+      "ma120": 19282,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "088790",
+      "name": "진도",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 3030,
+      "open": 2835,
+      "chg_pct": 4.84,
+      "vol_ratio": 2.5,
+      "rsi": 77.0,
+      "rise_from_bottom": 59.5,
+      "ma20": 2628,
+      "ma60": 2480,
+      "ma120": 2400,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "122640",
+      "name": "예스티",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 32050,
+      "open": 31300,
+      "chg_pct": 3.72,
+      "vol_ratio": 2.4,
+      "rsi": 67.4,
+      "rise_from_bottom": 102.7,
+      "ma20": 25320,
+      "ma60": 26557,
+      "ma120": 27058,
+      "tags": [
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "067280",
+      "name": "멀티캠퍼스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 31150,
+      "open": 31600,
+      "chg_pct": -2.2,
+      "vol_ratio": 2.4,
+      "rsi": 71.0,
+      "rise_from_bottom": 44.9,
+      "ma20": 28750,
+      "ma60": 27338,
+      "ma120": 25602,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "012330",
+      "name": "현대모비스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 415000,
+      "open": 401000,
+      "chg_pct": 5.6,
+      "vol_ratio": 2.3,
+      "rsi": 66.0,
+      "rise_from_bottom": 35.2,
+      "ma20": 360975,
+      "ma60": 356100,
+      "ma120": 412117,
+      "tags": [
+        "주봉돌파"
+      ]
+    },
+    {
+      "code": "058630",
+      "name": "엠게임",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4635,
+      "open": 4495,
+      "chg_pct": 4.27,
+      "vol_ratio": 2.2,
+      "rsi": 71.7,
+      "rise_from_bottom": 38.2,
+      "ma20": 4240,
+      "ma60": 4020,
+      "ma120": 4159,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "204270",
+      "name": "제이앤티씨",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 22300,
+      "open": 20750,
+      "chg_pct": 5.69,
+      "vol_ratio": 2.1,
+      "rsi": 69.6,
+      "rise_from_bottom": 100.2,
+      "ma20": 17510,
+      "ma60": 19041,
+      "ma120": 18360,
+      "tags": [
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "456160",
+      "name": "지투지바이오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 59700,
+      "open": 53200,
+      "chg_pct": 12.22,
+      "vol_ratio": 2.0,
+      "rsi": 68.1,
+      "rise_from_bottom": 166.5,
+      "ma20": 49875,
+      "ma60": 41011,
+      "ma120": 38250,
+      "tags": [
+        "주봉돌파",
+        "매도주의"
+      ]
+    },
+    {
+      "code": "456070",
+      "name": "이엔셀",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7300,
+      "open": 7000,
+      "chg_pct": 4.58,
+      "vol_ratio": 2.0,
+      "rsi": 84.2,
+      "rise_from_bottom": 113.1,
+      "ma20": 5172,
+      "ma60": 5039,
+      "ma120": 5601,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "008930",
+      "name": "한미사이언스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 61900,
+      "open": 62600,
+      "chg_pct": -1.59,
+      "vol_ratio": 1.9,
+      "rsi": 61.5,
+      "rise_from_bottom": 141.8,
+      "ma20": 57298,
+      "ma60": 52155,
+      "ma120": 46678,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "007700",
+      "name": "F&F홀딩스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 17310,
+      "open": 16970,
+      "chg_pct": 1.58,
+      "vol_ratio": 1.9,
+      "rsi": 71.1,
+      "rise_from_bottom": 38.3,
+      "ma20": 14848,
+      "ma60": 13796,
+      "ma120": 14065,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "059090",
+      "name": "미코",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 25400,
+      "open": 25050,
+      "chg_pct": 0.0,
+      "vol_ratio": 1.8,
+      "rsi": 67.3,
+      "rise_from_bottom": 124.8,
+      "ma20": 19480,
+      "ma60": 21144,
+      "ma120": 19198,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "005430",
+      "name": "한국공항",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 110000,
+      "open": 97900,
+      "chg_pct": 12.47,
+      "vol_ratio": 1.8,
+      "rsi": 64.6,
+      "rise_from_bottom": 103.0,
+      "ma20": 102805,
+      "ma60": 95938,
+      "ma120": 89423,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "494120",
+      "name": "큐리오시스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 20350,
+      "open": 18270,
+      "chg_pct": 12.12,
+      "vol_ratio": 1.8,
+      "rsi": 77.3,
+      "rise_from_bottom": 194.9,
+      "ma20": 14606,
+      "ma60": 11418,
+      "ma120": 10967,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "054920",
+      "name": "한컴위드",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7100,
+      "open": 6430,
+      "chg_pct": 8.4,
+      "vol_ratio": 1.8,
+      "rsi": 66.1,
+      "rise_from_bottom": 154.0,
+      "ma20": 5344,
+      "ma60": 4494,
+      "ma120": 4073,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "028050",
+      "name": "삼성E&A",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 72500,
+      "open": 69100,
+      "chg_pct": 5.22,
+      "vol_ratio": 1.6,
+      "rsi": 67.7,
+      "rise_from_bottom": 213.2,
+      "ma20": 63800,
+      "ma60": 58542,
+      "ma120": 52648,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "298830",
+      "name": "슈어소프트테크",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4820,
+      "open": 4690,
+      "chg_pct": 2.01,
+      "vol_ratio": 1.6,
+      "rsi": 74.4,
+      "rise_from_bottom": 60.7,
+      "ma20": 4139,
+      "ma60": 3881,
+      "ma120": 3992,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "038290",
+      "name": "마크로젠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14820,
+      "open": 14200,
+      "chg_pct": 5.18,
+      "vol_ratio": 1.6,
+      "rsi": 89.5,
+      "rise_from_bottom": 42.0,
+      "ma20": 12129,
+      "ma60": 11739,
+      "ma120": 11889,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "388870",
+      "name": "파로스아이바이오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7950,
+      "open": 7580,
+      "chg_pct": 6.28,
+      "vol_ratio": 1.6,
+      "rsi": 70.5,
+      "rise_from_bottom": 114.3,
+      "ma20": 6966,
+      "ma60": 6287,
+      "ma120": 5787,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "104040",
+      "name": "디에스엠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3595,
+      "open": 3560,
+      "chg_pct": 0.84,
+      "vol_ratio": 1.6,
+      "rsi": 75.8,
+      "rise_from_bottom": 155.0,
+      "ma20": 3122,
+      "ma60": 3067,
+      "ma120": 2752,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "088280",
+      "name": "쏘닉스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4715,
+      "open": 4445,
+      "chg_pct": 5.25,
+      "vol_ratio": 1.6,
+      "rsi": 67.4,
+      "rise_from_bottom": 193.8,
+      "ma20": 3712,
+      "ma60": 3673,
+      "ma120": 3148,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "310210",
+      "name": "보로노이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 210500,
+      "open": 200000,
+      "chg_pct": 3.69,
+      "vol_ratio": 1.5,
+      "rsi": 78.1,
+      "rise_from_bottom": 133.9,
+      "ma20": 160275,
+      "ma60": 134123,
+      "ma120": 144208,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "058400",
+      "name": "KNN",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 6650,
+      "open": 6220,
+      "chg_pct": 6.74,
+      "vol_ratio": 1.5,
+      "rsi": 70.5,
+      "rise_from_bottom": 50.6,
+      "ma20": 5990,
+      "ma60": 5749,
+      "ma120": 5604,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "277410",
+      "name": "인산가",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7270,
+      "open": 7150,
+      "chg_pct": 0.28,
+      "vol_ratio": 1.5,
+      "rsi": 81.2,
+      "rise_from_bottom": 63.4,
+      "ma20": 5964,
+      "ma60": 5434,
+      "ma120": 5740,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "377450",
+      "name": "리파인",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 15570,
+      "open": 15420,
+      "chg_pct": 0.97,
+      "vol_ratio": 1.4,
+      "rsi": 71.3,
+      "rise_from_bottom": 84.9,
+      "ma20": 14944,
+      "ma60": 14254,
+      "ma120": 13798,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "033560",
+      "name": "블루콤",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5750,
+      "open": 5670,
+      "chg_pct": -0.69,
+      "vol_ratio": 1.4,
+      "rsi": 51.4,
+      "rise_from_bottom": 108.3,
+      "ma20": 5730,
+      "ma60": 5654,
+      "ma120": 5059,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "318020",
+      "name": "포인트모바일",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3745,
+      "open": 3510,
+      "chg_pct": 7.77,
+      "vol_ratio": 1.4,
+      "rsi": 76.7,
+      "rise_from_bottom": 108.1,
+      "ma20": 2902,
+      "ma60": 2524,
+      "ma120": 2444,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "258790",
+      "name": "소프트캠프",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 6620,
+      "open": 6070,
+      "chg_pct": 7.82,
+      "vol_ratio": 1.4,
+      "rsi": 54.4,
+      "rise_from_bottom": 112.9,
+      "ma20": 5996,
+      "ma60": 6434,
+      "ma120": 5553,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "031980",
+      "name": "피에스케이홀딩스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 145700,
+      "open": 139700,
+      "chg_pct": 2.82,
+      "vol_ratio": 1.3,
+      "rsi": 54.1,
+      "rise_from_bottom": 259.8,
+      "ma20": 133620,
+      "ma60": 157200,
+      "ma120": 142232,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "327260",
+      "name": "RF머트리얼즈",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 35900,
+      "open": 34450,
+      "chg_pct": 2.57,
+      "vol_ratio": 1.3,
+      "rsi": 61.3,
+      "rise_from_bottom": 288.8,
+      "ma20": 29740,
+      "ma60": 35691,
+      "ma120": 33715,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "034730",
+      "name": "SK",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 533000,
+      "open": 562000,
+      "chg_pct": -6.16,
+      "vol_ratio": 1.2,
+      "rsi": 48.9,
+      "rise_from_bottom": 119.3,
+      "ma20": 536725,
+      "ma60": 518983,
+      "ma120": 554171,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "328130",
+      "name": "루닛",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 19720,
+      "open": 19170,
+      "chg_pct": 4.34,
+      "vol_ratio": 1.2,
+      "rsi": 66.1,
+      "rise_from_bottom": 141.1,
+      "ma20": 17075,
+      "ma60": 14553,
+      "ma120": 12152,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "000640",
+      "name": "동아제약",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 108200,
+      "open": 107000,
+      "chg_pct": 1.31,
+      "vol_ratio": 1.2,
+      "rsi": 71.7,
+      "rise_from_bottom": 45.2,
+      "ma20": 99680,
+      "ma60": 93653,
+      "ma120": 90845,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "099750",
+      "name": "이지케어텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7140,
+      "open": 6960,
+      "chg_pct": 0.0,
+      "vol_ratio": 1.2,
+      "rsi": 70.0,
+      "rise_from_bottom": 26.1,
+      "ma20": 6556,
+      "ma60": 6587,
+      "ma120": 6589,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "196700",
+      "name": "웹스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1771,
+      "open": 1622,
+      "chg_pct": 9.19,
+      "vol_ratio": 1.2,
+      "rsi": 84.5,
+      "rise_from_bottom": 133.9,
+      "ma20": 1071,
+      "ma60": 1101,
+      "ma120": 1180,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "047040",
+      "name": "대우건설",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 11460,
+      "open": 11340,
+      "chg_pct": 1.24,
+      "vol_ratio": 1.1,
+      "rsi": 48.6,
+      "rise_from_bottom": 220.6,
+      "ma20": 11212,
+      "ma60": 13037,
+      "ma120": 15033,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 322500,
+      "open": 306500,
+      "chg_pct": 1.26,
+      "vol_ratio": 1.1,
+      "rsi": 79.5,
+      "rise_from_bottom": 534.8,
+      "ma20": 202185,
+      "ma60": 130135,
+      "ma120": 93514,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "032820",
+      "name": "우리기술",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 8270,
+      "open": 8150,
+      "chg_pct": 2.61,
+      "vol_ratio": 1.1,
+      "rsi": 45.0,
+      "rise_from_bottom": 130.4,
+      "ma20": 8627,
+      "ma60": 9509,
+      "ma120": 10444,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "170920",
+      "name": "엘티씨",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 38200,
+      "open": 40750,
+      "chg_pct": -7.73,
+      "vol_ratio": 1.1,
+      "rsi": 55.4,
+      "rise_from_bottom": 144.7,
+      "ma20": 34735,
+      "ma60": 35260,
+      "ma120": 37654,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "093520",
+      "name": "매커스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 32900,
+      "open": 30950,
+      "chg_pct": 4.28,
+      "vol_ratio": 1.1,
+      "rsi": 63.2,
+      "rise_from_bottom": 105.6,
+      "ma20": 30240,
+      "ma60": 28116,
+      "ma120": 25405,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "138080",
+      "name": "오이솔루션",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 27150,
+      "open": 27000,
+      "chg_pct": 0.0,
+      "vol_ratio": 1.1,
+      "rsi": 55.6,
+      "rise_from_bottom": 111.0,
+      "ma20": 25187,
+      "ma60": 25649,
+      "ma120": 23920,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "042510",
+      "name": "라온시큐어",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 27550,
+      "open": 27050,
+      "chg_pct": -0.36,
+      "vol_ratio": 1.1,
+      "rsi": 64.6,
+      "rise_from_bottom": 335.9,
+      "ma20": 22030,
+      "ma60": 17676,
+      "ma120": 12986,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "489460",
+      "name": "바이오비쥬",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 19400,
+      "open": 19360,
+      "chg_pct": 0.94,
+      "vol_ratio": 1.1,
+      "rsi": 79.6,
+      "rise_from_bottom": 270.9,
+      "ma20": 17966,
+      "ma60": 14698,
+      "ma120": 12138,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "03473K",
+      "name": "SK우",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 374000,
+      "open": 370500,
+      "chg_pct": -2.22,
+      "vol_ratio": 1.1,
+      "rsi": 49.3,
+      "rise_from_bottom": 100.5,
+      "ma20": 375250,
+      "ma60": 363317,
+      "ma120": 367804,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "462860",
+      "name": "더즌",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2985,
+      "open": 2965,
+      "chg_pct": -0.17,
+      "vol_ratio": 1.1,
+      "rsi": 76.5,
+      "rise_from_bottom": 88.0,
+      "ma20": 2235,
+      "ma60": 2323,
+      "ma120": 2335,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "046440",
+      "name": "KG파이낸셜",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4400,
+      "open": 4370,
+      "chg_pct": 0.0,
+      "vol_ratio": 1.1,
+      "rsi": 79.6,
+      "rise_from_bottom": 25.7,
+      "ma20": 3980,
+      "ma60": 3953,
+      "ma120": 4013,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "273060",
+      "name": "와이즈버즈",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9090,
+      "open": 8670,
+      "chg_pct": 3.89,
+      "vol_ratio": 1.1,
+      "rsi": 86.5,
+      "rise_from_bottom": 200.5,
+      "ma20": 5386,
+      "ma60": 4191,
+      "ma120": 4220,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "468530",
+      "name": "프로티나",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 82900,
+      "open": 79300,
+      "chg_pct": 6.15,
+      "vol_ratio": 1.0,
+      "rsi": 67.4,
+      "rise_from_bottom": 434.8,
+      "ma20": 68780,
+      "ma60": 55630,
+      "ma120": 41921,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "053610",
+      "name": "프로텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 79600,
+      "open": 80800,
+      "chg_pct": -2.93,
+      "vol_ratio": 1.0,
+      "rsi": 63.5,
+      "rise_from_bottom": 149.5,
+      "ma20": 70525,
+      "ma60": 68108,
+      "ma120": 65764,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "448900",
+      "name": "한국피아이엠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 88900,
+      "open": 93500,
+      "chg_pct": -4.1,
+      "vol_ratio": 1.0,
+      "rsi": 70.5,
+      "rise_from_bottom": 171.9,
+      "ma20": 66748,
+      "ma60": 52613,
+      "ma120": 52987,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "019210",
+      "name": "와이지-원",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 11740,
+      "open": 11380,
+      "chg_pct": 3.44,
+      "vol_ratio": 1.0,
+      "rsi": 58.9,
+      "rise_from_bottom": 135.5,
+      "ma20": 10630,
+      "ma60": 10834,
+      "ma120": 14112,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "000700",
+      "name": "유수홀딩스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 12840,
+      "open": 12830,
+      "chg_pct": 0.08,
+      "vol_ratio": 1.0,
+      "rsi": 91.5,
+      "rise_from_bottom": 156.8,
+      "ma20": 7738,
+      "ma60": 6781,
+      "ma120": 6496,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "071200",
+      "name": "인피니트헬스케어",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 10640,
+      "open": 10040,
+      "chg_pct": 7.8,
+      "vol_ratio": 1.0,
+      "rsi": 53.7,
+      "rise_from_bottom": 102.7,
+      "ma20": 10454,
+      "ma60": 10917,
+      "ma120": 10008,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "003610",
+      "name": "방림",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 6070,
+      "open": 6000,
+      "chg_pct": 0.17,
+      "vol_ratio": 1.0,
+      "rsi": 70.5,
+      "rise_from_bottom": 25.0,
+      "ma20": 5724,
+      "ma60": 5645,
+      "ma120": 5527,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "141000",
+      "name": "비아트론",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 15780,
+      "open": 14900,
+      "chg_pct": 4.5,
+      "vol_ratio": 1.0,
+      "rsi": 70.9,
+      "rise_from_bottom": 142.8,
+      "ma20": 12458,
+      "ma60": 11789,
+      "ma120": 10201,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "119610",
+      "name": "인터로조",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 15470,
+      "open": 14840,
+      "chg_pct": 4.53,
+      "vol_ratio": 1.0,
+      "rsi": 71.0,
+      "rise_from_bottom": 29.2,
+      "ma20": 13322,
+      "ma60": 14264,
+      "ma120": 14425,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "049950",
+      "name": "미래컴퍼니",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14150,
+      "open": 14010,
+      "chg_pct": 1.0,
+      "vol_ratio": 1.0,
+      "rsi": 77.0,
+      "rise_from_bottom": 77.1,
+      "ma20": 12334,
+      "ma60": 10812,
+      "ma120": 10575,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "453450",
+      "name": "그리드위즈",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 13750,
+      "open": 13500,
+      "chg_pct": 1.48,
+      "vol_ratio": 1.0,
+      "rsi": 76.6,
+      "rise_from_bottom": 71.9,
+      "ma20": 10768,
+      "ma60": 10984,
+      "ma120": 12405,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "189330",
+      "name": "씨이랩",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7710,
+      "open": 7320,
+      "chg_pct": 4.47,
+      "vol_ratio": 1.0,
+      "rsi": 56.0,
+      "rise_from_bottom": 126.8,
+      "ma20": 6931,
+      "ma60": 8117,
+      "ma120": 9896,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5990,
+      "open": 5700,
+      "chg_pct": 1.35,
+      "vol_ratio": 1.0,
+      "rsi": 89.6,
+      "rise_from_bottom": 170.4,
+      "ma20": 3510,
+      "ma60": 3174,
+      "ma120": 2993,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "437730",
+      "name": "삼현",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 80700,
+      "open": 86000,
+      "chg_pct": -1.94,
+      "vol_ratio": 0.9,
+      "rsi": 65.2,
+      "rise_from_bottom": 211.6,
+      "ma20": 69940,
+      "ma60": 53519,
+      "ma120": 44702,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "099320",
+      "name": "쎄트렉아이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 95700,
+      "open": 96600,
+      "chg_pct": 0.42,
+      "vol_ratio": 0.9,
+      "rsi": 68.1,
+      "rise_from_bottom": 101.5,
+      "ma20": 83375,
+      "ma60": 69825,
+      "ma120": 72859,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "001820",
+      "name": "삼화콘덴서",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 95100,
+      "open": 93000,
+      "chg_pct": 0.74,
+      "vol_ratio": 0.9,
+      "rsi": 54.3,
+      "rise_from_bottom": 237.2,
+      "ma20": 86170,
+      "ma60": 105628,
+      "ma120": 104712,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "092870",
+      "name": "엑시콘",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 64900,
+      "open": 68900,
+      "chg_pct": -9.48,
+      "vol_ratio": 0.9,
+      "rsi": 56.7,
+      "rise_from_bottom": 541.9,
+      "ma20": 58220,
+      "ma60": 54561,
+      "ma120": 37895,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "029530",
+      "name": "신도리코",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 45050,
+      "open": 46000,
+      "chg_pct": -0.33,
+      "vol_ratio": 0.9,
+      "rsi": 72.8,
+      "rise_from_bottom": 30.6,
+      "ma20": 42600,
+      "ma60": 39292,
+      "ma120": 39910,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "394800",
+      "name": "쓰리빌리언",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 10940,
+      "open": 10700,
+      "chg_pct": 6.21,
+      "vol_ratio": 0.9,
+      "rsi": 71.4,
+      "rise_from_bottom": 172.1,
+      "ma20": 8468,
+      "ma60": 6697,
+      "ma120": 6070,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "077500",
+      "name": "유니퀘스트",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 13950,
+      "open": 13780,
+      "chg_pct": 0.79,
+      "vol_ratio": 0.9,
+      "rsi": 67.2,
+      "rise_from_bottom": 242.3,
+      "ma20": 11264,
+      "ma60": 10881,
+      "ma120": 8629,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "094840",
+      "name": "슈프리마에이치큐",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 15390,
+      "open": 15220,
+      "chg_pct": 1.99,
+      "vol_ratio": 0.9,
+      "rsi": 68.4,
+      "rise_from_bottom": 154.0,
+      "ma20": 13214,
+      "ma60": 13046,
+      "ma120": 12958,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "053580",
+      "name": "웹케시",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9230,
+      "open": 9360,
+      "chg_pct": -3.55,
+      "vol_ratio": 0.9,
+      "rsi": 74.1,
+      "rise_from_bottom": 69.4,
+      "ma20": 6787,
+      "ma60": 6737,
+      "ma120": 6720,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "137080",
+      "name": "나래나노텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7040,
+      "open": 7120,
+      "chg_pct": -1.4,
+      "vol_ratio": 0.9,
+      "rsi": 53.3,
+      "rise_from_bottom": 118.0,
+      "ma20": 6984,
+      "ma60": 6830,
+      "ma120": 6339,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "199550",
+      "name": "레이저옵텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3855,
+      "open": 3800,
+      "chg_pct": 0.65,
+      "vol_ratio": 0.9,
+      "rsi": 69.8,
+      "rise_from_bottom": 102.9,
+      "ma20": 3274,
+      "ma60": 3079,
+      "ma120": 2992,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 1224000,
+      "open": 1229000,
+      "chg_pct": -1.69,
+      "vol_ratio": 0.8,
+      "rsi": 49.6,
+      "rise_from_bottom": 133.1,
+      "ma20": 1197300,
+      "ma60": 1344800,
+      "ma120": 1580658,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "402340",
+      "name": "SK스퀘어",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 713000,
+      "open": 728000,
+      "chg_pct": -2.86,
+      "vol_ratio": 0.8,
+      "rsi": 45.8,
+      "rise_from_bottom": 160.7,
+      "ma20": 730800,
+      "ma60": 833633,
+      "ma120": 995033,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "161890",
+      "name": "한국콜마",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 136000,
+      "open": 140200,
+      "chg_pct": -2.02,
+      "vol_ratio": 0.8,
+      "rsi": 54.9,
+      "rise_from_bottom": 124.4,
+      "ma20": 134370,
+      "ma60": 127143,
+      "ma120": 125018,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "080220",
+      "name": "제주반도체",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 53300,
+      "open": 53800,
+      "chg_pct": -2.2,
+      "vol_ratio": 0.8,
+      "rsi": 47.8,
+      "rise_from_bottom": 196.3,
+      "ma20": 52658,
+      "ma60": 62683,
+      "ma120": 70198,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "036540",
+      "name": "SFA반도체",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9550,
+      "open": 9860,
+      "chg_pct": -4.5,
+      "vol_ratio": 0.8,
+      "rsi": 57.1,
+      "rise_from_bottom": 155.7,
+      "ma20": 8734,
+      "ma60": 9036,
+      "ma120": 7464,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "420770",
+      "name": "기가비스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 91200,
+      "open": 91800,
+      "chg_pct": -2.36,
+      "vol_ratio": 0.8,
+      "rsi": 57.5,
+      "rise_from_bottom": 206.0,
+      "ma20": 80070,
+      "ma60": 94632,
+      "ma120": 109244,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "425420",
+      "name": "티에프이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 62000,
+      "open": 59500,
+      "chg_pct": 1.64,
+      "vol_ratio": 0.8,
+      "rsi": 52.3,
+      "rise_from_bottom": 163.8,
+      "ma20": 56205,
+      "ma60": 65725,
+      "ma120": 53520,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "073490",
+      "name": "LIG아큐버",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 47400,
+      "open": 47300,
+      "chg_pct": 0.53,
+      "vol_ratio": 0.8,
+      "rsi": 61.4,
+      "rise_from_bottom": 117.4,
+      "ma20": 43338,
+      "ma60": 34241,
+      "ma120": 31482,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "294570",
+      "name": "쿠콘",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 35400,
+      "open": 35300,
+      "chg_pct": -4.07,
+      "vol_ratio": 0.8,
+      "rsi": 74.0,
+      "rise_from_bottom": 172.3,
+      "ma20": 24682,
+      "ma60": 23935,
+      "ma120": 23027,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "417840",
+      "name": "저스템",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9950,
+      "open": 10270,
+      "chg_pct": -4.33,
+      "vol_ratio": 0.8,
+      "rsi": 45.4,
+      "rise_from_bottom": 193.7,
+      "ma20": 9956,
+      "ma60": 12842,
+      "ma120": 12630,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "338840",
+      "name": "와이바이오로직스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 13580,
+      "open": 13560,
+      "chg_pct": -1.16,
+      "vol_ratio": 0.8,
+      "rsi": 68.1,
+      "rise_from_bottom": 114.5,
+      "ma20": 10796,
+      "ma60": 9190,
+      "ma120": 9416,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "212560",
+      "name": "네오오토",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14200,
+      "open": 14920,
+      "chg_pct": -3.07,
+      "vol_ratio": 0.8,
+      "rsi": 65.9,
+      "rise_from_bottom": 128.7,
+      "ma20": 11911,
+      "ma60": 10087,
+      "ma120": 10197,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "036560",
+      "name": "KZ정밀",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 12150,
+      "open": 11950,
+      "chg_pct": 0.83,
+      "vol_ratio": 0.8,
+      "rsi": 75.3,
+      "rise_from_bottom": 21.3,
+      "ma20": 11264,
+      "ma60": 11274,
+      "ma120": 11613,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "443670",
+      "name": "에스피소프트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7460,
+      "open": 7050,
+      "chg_pct": 4.19,
+      "vol_ratio": 0.8,
+      "rsi": 55.9,
+      "rise_from_bottom": 196.0,
+      "ma20": 6622,
+      "ma60": 5351,
+      "ma120": 4355,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "240550",
+      "name": "동방메디컬",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7040,
+      "open": 6960,
+      "chg_pct": 2.03,
+      "vol_ratio": 0.8,
+      "rsi": 71.6,
+      "rise_from_bottom": 56.4,
+      "ma20": 6282,
+      "ma60": 5859,
+      "ma120": 5826,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "170790",
+      "name": "파이오링크",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 21800,
+      "open": 22750,
+      "chg_pct": -4.18,
+      "vol_ratio": 0.8,
+      "rsi": 66.3,
+      "rise_from_bottom": 208.3,
+      "ma20": 16300,
+      "ma60": 11268,
+      "ma120": 9692,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "003780",
+      "name": "진양산업",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 9080,
+      "open": 9150,
+      "chg_pct": -1.41,
+      "vol_ratio": 0.8,
+      "rsi": 72.1,
+      "rise_from_bottom": 148.1,
+      "ma20": 7616,
+      "ma60": 6162,
+      "ma120": 5153,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "016090",
+      "name": "대현",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 1765,
+      "open": 1770,
+      "chg_pct": -0.28,
+      "vol_ratio": 0.8,
+      "rsi": 75.8,
+      "rise_from_bottom": 33.7,
+      "ma20": 1629,
+      "ma60": 1492,
+      "ma120": 1478,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "011330",
+      "name": "유니켐",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 6880,
+      "open": 7280,
+      "chg_pct": -4.44,
+      "vol_ratio": 0.8,
+      "rsi": 63.7,
+      "rise_from_bottom": 124.8,
+      "ma20": 6048,
+      "ma60": 5507,
+      "ma120": 4844,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "065690",
+      "name": "파커스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2760,
+      "open": 2720,
+      "chg_pct": -0.18,
+      "vol_ratio": 0.8,
+      "rsi": 95.6,
+      "rise_from_bottom": 296.6,
+      "ma20": 2333,
+      "ma60": 2069,
+      "ma120": 1779,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "069920",
+      "name": "엑시온그룹",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1114,
+      "open": 1041,
+      "chg_pct": 7.53,
+      "vol_ratio": 0.8,
+      "rsi": 29.3,
+      "rise_from_bottom": 123.2,
+      "ma20": 1565,
+      "ma60": 1536,
+      "ma120": 1284,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "032080",
+      "name": "아즈텍WB",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2095,
+      "open": 2055,
+      "chg_pct": 0.72,
+      "vol_ratio": 0.8,
+      "rsi": 72.6,
+      "rise_from_bottom": 0.0,
+      "ma20": 1858,
+      "ma60": 1838,
+      "ma120": 1957,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "009150",
+      "name": "삼성전기",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 980000,
+      "open": 976000,
+      "chg_pct": -1.41,
+      "vol_ratio": 0.7,
+      "rsi": 52.4,
+      "rise_from_bottom": 293.6,
+      "ma20": 917650,
+      "ma60": 1099783,
+      "ma120": 1263017,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "319660",
+      "name": "피에스케이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 92000,
+      "open": 92800,
+      "chg_pct": -2.75,
+      "vol_ratio": 0.7,
+      "rsi": 52.9,
+      "rise_from_bottom": 212.4,
+      "ma20": 84025,
+      "ma60": 106357,
+      "ma120": 125091,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "020150",
+      "name": "롯데에너지머티리얼즈",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 47700,
+      "open": 49400,
+      "chg_pct": -3.34,
+      "vol_ratio": 0.7,
+      "rsi": 57.4,
+      "rise_from_bottom": 111.1,
+      "ma20": 44708,
+      "ma60": 44488,
+      "ma120": 39601,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "232140",
+      "name": "와이씨",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 16460,
+      "open": 16900,
+      "chg_pct": -4.41,
+      "vol_ratio": 0.7,
+      "rsi": 60.7,
+      "rise_from_bottom": 141.3,
+      "ma20": 14697,
+      "ma60": 14120,
+      "ma120": 12448,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "160190",
+      "name": "하이젠알앤엠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 30800,
+      "open": 31700,
+      "chg_pct": -1.28,
+      "vol_ratio": 0.7,
+      "rsi": 70.3,
+      "rise_from_bottom": 180.0,
+      "ma20": 23764,
+      "ma60": 22073,
+      "ma120": 20424,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "144960",
+      "name": "뉴파워프라즈마",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9930,
+      "open": 9950,
+      "chg_pct": -1.29,
+      "vol_ratio": 0.7,
+      "rsi": 45.1,
+      "rise_from_bottom": 109.1,
+      "ma20": 10082,
+      "ma60": 11968,
+      "ma120": 10740,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "199430",
+      "name": "케이엔알시스템",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 18080,
+      "open": 18850,
+      "chg_pct": -3.83,
+      "vol_ratio": 0.7,
+      "rsi": 53.1,
+      "rise_from_bottom": 112.5,
+      "ma20": 17530,
+      "ma60": 16044,
+      "ma120": 15195,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "041520",
+      "name": "이엘씨",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14620,
+      "open": 14650,
+      "chg_pct": 0.0,
+      "vol_ratio": 0.7,
+      "rsi": 74.1,
+      "rise_from_bottom": 131.0,
+      "ma20": 12586,
+      "ma60": 12106,
+      "ma120": 11176,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "089600",
+      "name": "KT나스미디어",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 13870,
+      "open": 13930,
+      "chg_pct": 0.43,
+      "vol_ratio": 0.7,
+      "rsi": 74.7,
+      "rise_from_bottom": 53.4,
+      "ma20": 13038,
+      "ma60": 12517,
+      "ma120": 11947,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "411080",
+      "name": "샌즈랩",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 8690,
+      "open": 8250,
+      "chg_pct": 2.96,
+      "vol_ratio": 0.7,
+      "rsi": 58.1,
+      "rise_from_bottom": 193.1,
+      "ma20": 7436,
+      "ma60": 6924,
+      "ma120": 5613,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "255440",
+      "name": "야스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7660,
+      "open": 7690,
+      "chg_pct": 0.79,
+      "vol_ratio": 0.7,
+      "rsi": 52.0,
+      "rise_from_bottom": 109.9,
+      "ma20": 7377,
+      "ma60": 8234,
+      "ma120": 7625,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "331740",
+      "name": "아우토크립트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 10210,
+      "open": 9710,
+      "chg_pct": 5.26,
+      "vol_ratio": 0.7,
+      "rsi": 71.9,
+      "rise_from_bottom": 136.3,
+      "ma20": 7030,
+      "ma60": 6298,
+      "ma120": 6509,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "242040",
+      "name": "나무AX",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2650,
+      "open": 2595,
+      "chg_pct": 2.32,
+      "vol_ratio": 0.7,
+      "rsi": 55.4,
+      "rise_from_bottom": 102.6,
+      "ma20": 2496,
+      "ma60": 2617,
+      "ma120": 3132,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "419080",
+      "name": "엔젯",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 6190,
+      "open": 6250,
+      "chg_pct": -1.43,
+      "vol_ratio": 0.7,
+      "rsi": 76.5,
+      "rise_from_bottom": 106.3,
+      "ma20": 5008,
+      "ma60": 4652,
+      "ma120": 4733,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "014990",
+      "name": "인디에프",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 3065,
+      "open": 3040,
+      "chg_pct": -3.62,
+      "vol_ratio": 0.7,
+      "rsi": 51.4,
+      "rise_from_bottom": 118.0,
+      "ma20": 2873,
+      "ma60": 3122,
+      "ma120": 2856,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "064480",
+      "name": "브리지텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2845,
+      "open": 2840,
+      "chg_pct": 0.18,
+      "vol_ratio": 0.7,
+      "rsi": 73.0,
+      "rise_from_bottom": 40.8,
+      "ma20": 2446,
+      "ma60": 2374,
+      "ma120": 2565,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "060900",
+      "name": "에이전트AI",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2420,
+      "open": 2595,
+      "chg_pct": 0.83,
+      "vol_ratio": 0.7,
+      "rsi": 52.3,
+      "rise_from_bottom": 141.3,
+      "ma20": 2210,
+      "ma60": 1969,
+      "ma120": 2994,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "353200",
+      "name": "대덕전자",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 84900,
+      "open": 85500,
+      "chg_pct": -2.19,
+      "vol_ratio": 0.6,
+      "rsi": 48.1,
+      "rise_from_bottom": 104.3,
+      "ma20": 81740,
+      "ma60": 105103,
+      "ma120": 108111,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "192820",
+      "name": "코스맥스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 348500,
+      "open": 358000,
+      "chg_pct": -1.27,
+      "vol_ratio": 0.6,
+      "rsi": 62.1,
+      "rise_from_bottom": 147.2,
+      "ma20": 331625,
+      "ma60": 292675,
+      "ma120": 258026,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "010170",
+      "name": "대한광통신",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14670,
+      "open": 15120,
+      "chg_pct": -3.3,
+      "vol_ratio": 0.6,
+      "rsi": 50.2,
+      "rise_from_bottom": 622.3,
+      "ma20": 14758,
+      "ma60": 14536,
+      "ma120": 13484,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "281820",
+      "name": "케이씨텍",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 111800,
+      "open": 113400,
+      "chg_pct": -3.29,
+      "vol_ratio": 0.6,
+      "rsi": 62.3,
+      "rise_from_bottom": 218.5,
+      "ma20": 96705,
+      "ma60": 91208,
+      "ma120": 84175,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "323280",
+      "name": "태성",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 49000,
+      "open": 50000,
+      "chg_pct": -3.16,
+      "vol_ratio": 0.6,
+      "rsi": 48.9,
+      "rise_from_bottom": 105.9,
+      "ma20": 49488,
+      "ma60": 51158,
+      "ma120": 46618,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "356860",
+      "name": "티엘비",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 45600,
+      "open": 45300,
+      "chg_pct": -0.65,
+      "vol_ratio": 0.6,
+      "rsi": 55.7,
+      "rise_from_bottom": 132.7,
+      "ma20": 42525,
+      "ma60": 41541,
+      "ma120": 38017,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "032500",
+      "name": "케이엠더블유",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 24600,
+      "open": 25000,
+      "chg_pct": -0.81,
+      "vol_ratio": 0.6,
+      "rsi": 58.3,
+      "rise_from_bottom": 103.3,
+      "ma20": 23070,
+      "ma60": 20091,
+      "ma120": 18030,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "006110",
+      "name": "삼아알미늄",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 57400,
+      "open": 58700,
+      "chg_pct": -1.54,
+      "vol_ratio": 0.6,
+      "rsi": 60.5,
+      "rise_from_bottom": 155.1,
+      "ma20": 48530,
+      "ma60": 54444,
+      "ma120": 51361,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "252990",
+      "name": "샘씨엔에스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 13180,
+      "open": 13150,
+      "chg_pct": -1.93,
+      "vol_ratio": 0.6,
+      "rsi": 48.7,
+      "rise_from_bottom": 114.7,
+      "ma20": 12977,
+      "ma60": 15156,
+      "ma120": 14370,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "253590",
+      "name": "네오셈",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 13640,
+      "open": 13650,
+      "chg_pct": -2.5,
+      "vol_ratio": 0.6,
+      "rsi": 55.3,
+      "rise_from_bottom": 103.6,
+      "ma20": 12142,
+      "ma60": 13977,
+      "ma120": 12182,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "219130",
+      "name": "타이거일렉",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 73000,
+      "open": 74000,
+      "chg_pct": -1.88,
+      "vol_ratio": 0.6,
+      "rsi": 42.2,
+      "rise_from_bottom": 272.6,
+      "ma20": 76760,
+      "ma60": 86557,
+      "ma120": 77488,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "203650",
+      "name": "드림시큐리티",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3590,
+      "open": 3300,
+      "chg_pct": 9.12,
+      "vol_ratio": 0.6,
+      "rsi": 61.0,
+      "rise_from_bottom": 156.4,
+      "ma20": 3019,
+      "ma60": 2592,
+      "ma120": 2354,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "159010",
+      "name": "아스플로",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 27000,
+      "open": 26800,
+      "chg_pct": -1.1,
+      "vol_ratio": 0.6,
+      "rsi": 47.5,
+      "rise_from_bottom": 571.6,
+      "ma20": 26928,
+      "ma60": 29207,
+      "ma120": 24202,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "098120",
+      "name": "마이크로컨텍솔",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 36750,
+      "open": 36300,
+      "chg_pct": 0.68,
+      "vol_ratio": 0.6,
+      "rsi": 52.6,
+      "rise_from_bottom": 137.1,
+      "ma20": 32258,
+      "ma60": 43981,
+      "ma120": 38285,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "340450",
+      "name": "지씨지놈",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 11700,
+      "open": 12300,
+      "chg_pct": -3.86,
+      "vol_ratio": 0.6,
+      "rsi": 60.0,
+      "rise_from_bottom": 185.4,
+      "ma20": 10300,
+      "ma60": 9195,
+      "ma120": 7256,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "129920",
+      "name": "대성하이텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 13000,
+      "open": 12750,
+      "chg_pct": 1.48,
+      "vol_ratio": 0.6,
+      "rsi": 74.6,
+      "rise_from_bottom": 280.7,
+      "ma20": 9995,
+      "ma60": 7339,
+      "ma120": 6227,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "025560",
+      "name": "미래산업",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 6330,
+      "open": 6240,
+      "chg_pct": 0.32,
+      "vol_ratio": 0.6,
+      "rsi": 57.2,
+      "rise_from_bottom": 168.0,
+      "ma20": 5480,
+      "ma60": 6455,
+      "ma120": 7040,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "036170",
+      "name": "에이치엠넥스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2295,
+      "open": 2305,
+      "chg_pct": 0.0,
+      "vol_ratio": 0.6,
+      "rsi": 50.7,
+      "rise_from_bottom": 176.8,
+      "ma20": 2251,
+      "ma60": 2437,
+      "ma120": 2531,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "053350",
+      "name": "이니텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5470,
+      "open": 5640,
+      "chg_pct": -3.01,
+      "vol_ratio": 0.6,
+      "rsi": 54.9,
+      "rise_from_bottom": 152.7,
+      "ma20": 4861,
+      "ma60": 5260,
+      "ma120": 4506,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "089230",
+      "name": "THE E&M",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2155,
+      "open": 2120,
+      "chg_pct": 1.65,
+      "vol_ratio": 0.6,
+      "rsi": 40.6,
+      "rise_from_bottom": 136.8,
+      "ma20": 2406,
+      "ma60": 2328,
+      "ma120": 2060,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "321820",
+      "name": "아티스트컴퍼니",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4145,
+      "open": 4015,
+      "chg_pct": 1.59,
+      "vol_ratio": 0.6,
+      "rsi": 56.4,
+      "rise_from_bottom": 111.5,
+      "ma20": 3870,
+      "ma60": 3531,
+      "ma120": 2988,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "476080",
+      "name": "M83",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5710,
+      "open": 5530,
+      "chg_pct": 2.88,
+      "vol_ratio": 0.6,
+      "rsi": 67.5,
+      "rise_from_bottom": 108.4,
+      "ma20": 5163,
+      "ma60": 4392,
+      "ma120": 4118,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "434480",
+      "name": "모니터랩",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3710,
+      "open": 3620,
+      "chg_pct": 1.09,
+      "vol_ratio": 0.6,
+      "rsi": 57.8,
+      "rise_from_bottom": 106.1,
+      "ma20": 3281,
+      "ma60": 2994,
+      "ma120": 2738,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "188260",
+      "name": "세니젠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2470,
+      "open": 2540,
+      "chg_pct": -0.8,
+      "vol_ratio": 0.6,
+      "rsi": 73.8,
+      "rise_from_bottom": 84.2,
+      "ma20": 2096,
+      "ma60": 2040,
+      "ma120": 2027,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "096630",
+      "name": "에스코넥",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2180,
+      "open": 2110,
+      "chg_pct": 3.32,
+      "vol_ratio": 0.6,
+      "rsi": 87.8,
+      "rise_from_bottom": 71.7,
+      "ma20": 1715,
+      "ma60": 1594,
+      "ma120": 1728,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "043590",
+      "name": "웰킵스하이텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2165,
+      "open": 2120,
+      "chg_pct": -4.42,
+      "vol_ratio": 0.6,
+      "rsi": 57.5,
+      "rise_from_bottom": 188.7,
+      "ma20": 1860,
+      "ma60": 1793,
+      "ma120": 1525,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "044780",
+      "name": "에이치케이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1374,
+      "open": 1360,
+      "chg_pct": 1.78,
+      "vol_ratio": 0.6,
+      "rsi": 71.4,
+      "rise_from_bottom": 37.4,
+      "ma20": 1254,
+      "ma60": 1213,
+      "ma120": 1262,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "389680",
+      "name": "유디엠텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2545,
+      "open": 2695,
+      "chg_pct": -5.57,
+      "vol_ratio": 0.6,
+      "rsi": 33.4,
+      "rise_from_bottom": 167.9,
+      "ma20": 2990,
+      "ma60": 2920,
+      "ma120": 2287,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "085620",
+      "name": "미래에셋생명",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 21050,
+      "open": 22900,
+      "chg_pct": -7.88,
+      "vol_ratio": 0.5,
+      "rsi": 51.7,
+      "rise_from_bottom": 153.3,
+      "ma20": 20694,
+      "ma60": 19202,
+      "ma120": 19284,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "043260",
+      "name": "성호전자",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 18770,
+      "open": 18350,
+      "chg_pct": 2.12,
+      "vol_ratio": 0.5,
+      "rsi": 40.2,
+      "rise_from_bottom": 283.1,
+      "ma20": 21470,
+      "ma60": 24744,
+      "ma120": 21930,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "009155",
+      "name": "삼성전기우",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 347500,
+      "open": 351000,
+      "chg_pct": -1.42,
+      "vol_ratio": 0.5,
+      "rsi": 52.3,
+      "rise_from_bottom": 207.3,
+      "ma20": 325800,
+      "ma60": 383175,
+      "ma120": 446717,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "121600",
+      "name": "나노신소재",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 81200,
+      "open": 82900,
+      "chg_pct": -2.4,
+      "vol_ratio": 0.5,
+      "rsi": 60.0,
+      "rise_from_bottom": 144.6,
+      "ma20": 73595,
+      "ma60": 65835,
+      "ma120": 56272,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "029460",
+      "name": "케이씨",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 56800,
+      "open": 58400,
+      "chg_pct": -4.05,
+      "vol_ratio": 0.5,
+      "rsi": 65.0,
+      "rise_from_bottom": 140.7,
+      "ma20": 52765,
+      "ma60": 44442,
+      "ma120": 39019,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "024850",
+      "name": "HLB이노베이션",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 16040,
+      "open": 16500,
+      "chg_pct": -1.96,
+      "vol_ratio": 0.5,
+      "rsi": 46.8,
+      "rise_from_bottom": 125.7,
+      "ma20": 17118,
+      "ma60": 15562,
+      "ma120": 13688,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "456010",
+      "name": "아이씨티케이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 36250,
+      "open": 34750,
+      "chg_pct": 2.55,
+      "vol_ratio": 0.5,
+      "rsi": 63.7,
+      "rise_from_bottom": 229.5,
+      "ma20": 28646,
+      "ma60": 22690,
+      "ma120": 19418,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "125490",
+      "name": "한라캐스트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14110,
+      "open": 14640,
+      "chg_pct": -1.88,
+      "vol_ratio": 0.5,
+      "rsi": 60.0,
+      "rise_from_bottom": 132.8,
+      "ma20": 13053,
+      "ma60": 11327,
+      "ma120": 10380,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "187660",
+      "name": "페니트리움바이오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 6710,
+      "open": 6800,
+      "chg_pct": -1.61,
+      "vol_ratio": 0.5,
+      "rsi": 49.2,
+      "rise_from_bottom": 197.2,
+      "ma20": 6976,
+      "ma60": 6466,
+      "ma120": 5685,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "053300",
+      "name": "한국정보인증",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9810,
+      "open": 9230,
+      "chg_pct": 6.28,
+      "vol_ratio": 0.5,
+      "rsi": 66.7,
+      "rise_from_bottom": 159.5,
+      "ma20": 7961,
+      "ma60": 6117,
+      "ma120": 5362,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "354320",
+      "name": "알멕",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 52900,
+      "open": 53100,
+      "chg_pct": -0.38,
+      "vol_ratio": 0.5,
+      "rsi": 61.6,
+      "rise_from_bottom": 172.3,
+      "ma20": 44188,
+      "ma60": 45158,
+      "ma120": 37752,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "044820",
+      "name": "코스맥스비티아이",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 28800,
+      "open": 28500,
+      "chg_pct": 2.13,
+      "vol_ratio": 0.5,
+      "rsi": 67.6,
+      "rise_from_bottom": 143.9,
+      "ma20": 26585,
+      "ma60": 24410,
+      "ma120": 23236,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "051630",
+      "name": "진양화학",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 7590,
+      "open": 7700,
+      "chg_pct": -0.26,
+      "vol_ratio": 0.5,
+      "rsi": 76.9,
+      "rise_from_bottom": 762.5,
+      "ma20": 5596,
+      "ma60": 3698,
+      "ma120": 2519,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "126640",
+      "name": "화신정공",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3735,
+      "open": 3890,
+      "chg_pct": -3.49,
+      "vol_ratio": 0.5,
+      "rsi": 62.6,
+      "rise_from_bottom": 200.0,
+      "ma20": 2992,
+      "ma60": 3113,
+      "ma120": 3624,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "323350",
+      "name": "다원넥스뷰",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 15500,
+      "open": 16550,
+      "chg_pct": -8.23,
+      "vol_ratio": 0.5,
+      "rsi": 55.0,
+      "rise_from_bottom": 212.5,
+      "ma20": 15019,
+      "ma60": 12753,
+      "ma120": 10469,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "067920",
+      "name": "이글루",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 10650,
+      "open": 11100,
+      "chg_pct": -5.08,
+      "vol_ratio": 0.5,
+      "rsi": 58.3,
+      "rise_from_bottom": 131.5,
+      "ma20": 9507,
+      "ma60": 7200,
+      "ma120": 6249,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "950130",
+      "name": "엑세스바이오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2810,
+      "open": 2820,
+      "chg_pct": -0.53,
+      "vol_ratio": 0.5,
+      "rsi": 75.6,
+      "rise_from_bottom": 77.8,
+      "ma20": 2295,
+      "ma60": 2078,
+      "ma120": 2206,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "072950",
+      "name": "빛샘전자",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 11860,
+      "open": 11730,
+      "chg_pct": 1.11,
+      "vol_ratio": 0.5,
+      "rsi": 51.0,
+      "rise_from_bottom": 132.1,
+      "ma20": 11428,
+      "ma60": 12920,
+      "ma120": 10740,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "010640",
+      "name": "진양폴리",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 5340,
+      "open": 5580,
+      "chg_pct": -2.02,
+      "vol_ratio": 0.5,
+      "rsi": 69.7,
+      "rise_from_bottom": 272.6,
+      "ma20": 4436,
+      "ma60": 3312,
+      "ma120": 2562,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "214330",
+      "name": "금호에이치티",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 8300,
+      "open": 8200,
+      "chg_pct": 1.22,
+      "vol_ratio": 0.5,
+      "rsi": 71.3,
+      "rise_from_bottom": 85.5,
+      "ma20": 6652,
+      "ma60": 6756,
+      "ma120": 6489,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "006880",
+      "name": "신송홀딩스",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 5060,
+      "open": 4965,
+      "chg_pct": 0.2,
+      "vol_ratio": 0.5,
+      "rsi": 80.3,
+      "rise_from_bottom": 33.2,
+      "ma20": 4598,
+      "ma60": 4277,
+      "ma120": 4395,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "290270",
+      "name": "휴네시온",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4565,
+      "open": 4635,
+      "chg_pct": -1.51,
+      "vol_ratio": 0.5,
+      "rsi": 64.8,
+      "rise_from_bottom": 118.4,
+      "ma20": 3385,
+      "ma60": 2785,
+      "ma120": 2763,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "160550",
+      "name": "NEW",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1430,
+      "open": 1483,
+      "chg_pct": -3.57,
+      "vol_ratio": 0.5,
+      "rsi": 73.6,
+      "rise_from_bottom": 53.9,
+      "ma20": 1176,
+      "ma60": 1064,
+      "ma120": 1067,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "133750",
+      "name": "메가엠디",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1617,
+      "open": 1610,
+      "chg_pct": 0.68,
+      "vol_ratio": 0.5,
+      "rsi": 71.1,
+      "rise_from_bottom": 40.5,
+      "ma20": 1562,
+      "ma60": 1434,
+      "ma120": 1422,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "038070",
+      "name": "서린바이오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4065,
+      "open": 4065,
+      "chg_pct": 1.63,
+      "vol_ratio": 0.5,
+      "rsi": 70.3,
+      "rise_from_bottom": 26.6,
+      "ma20": 3679,
+      "ma60": 3700,
+      "ma120": 4010,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "438700",
+      "name": "버넥트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1945,
+      "open": 2075,
+      "chg_pct": -4.19,
+      "vol_ratio": 0.5,
+      "rsi": 70.3,
+      "rise_from_bottom": 97.1,
+      "ma20": 1355,
+      "ma60": 1555,
+      "ma120": 1672,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "000500",
+      "name": "가온전선",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 236500,
+      "open": 239500,
+      "chg_pct": -2.27,
+      "vol_ratio": 0.4,
+      "rsi": 48.5,
+      "rise_from_bottom": 469.8,
+      "ma20": 241765,
+      "ma60": 248468,
+      "ma120": 226630,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "181710",
+      "name": "NHN",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 66000,
+      "open": 67900,
+      "chg_pct": -3.65,
+      "vol_ratio": 0.4,
+      "rsi": 54.0,
+      "rise_from_bottom": 134.0,
+      "ma20": 61645,
+      "ma60": 58441,
+      "ma120": 54554,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "007810",
+      "name": "코리아써키트",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 75600,
+      "open": 77400,
+      "chg_pct": -3.57,
+      "vol_ratio": 0.4,
+      "rsi": 48.0,
+      "rise_from_bottom": 125.7,
+      "ma20": 77785,
+      "ma60": 77013,
+      "ma120": 69039,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "100790",
+      "name": "미래에셋벤처투자",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 20850,
+      "open": 22450,
+      "chg_pct": -6.71,
+      "vol_ratio": 0.4,
+      "rsi": 59.1,
+      "rise_from_bottom": 113.0,
+      "ma20": 18892,
+      "ma60": 15990,
+      "ma120": 15762,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "295310",
+      "name": "에이치브이엠",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 72100,
+      "open": 74000,
+      "chg_pct": -1.64,
+      "vol_ratio": 0.4,
+      "rsi": 61.4,
+      "rise_from_bottom": 165.1,
+      "ma20": 63902,
+      "ma60": 59762,
+      "ma120": 53672,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "089590",
+      "name": "제주항공",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 10250,
+      "open": 10370,
+      "chg_pct": -1.73,
+      "vol_ratio": 0.4,
+      "rsi": 65.0,
+      "rise_from_bottom": 157.2,
+      "ma20": 8984,
+      "ma60": 6853,
+      "ma120": 5632,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "126340",
+      "name": "비나텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 105700,
+      "open": 108200,
+      "chg_pct": -4.0,
+      "vol_ratio": 0.4,
+      "rsi": 53.1,
+      "rise_from_bottom": 144.7,
+      "ma20": 104150,
+      "ma60": 95113,
+      "ma120": 81506,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "263860",
+      "name": "지니언스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 64900,
+      "open": 64800,
+      "chg_pct": 0.31,
+      "vol_ratio": 0.4,
+      "rsi": 61.6,
+      "rise_from_bottom": 490.0,
+      "ma20": 56210,
+      "ma60": 35273,
+      "ma120": 24807,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "064290",
+      "name": "인텍플러스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 44600,
+      "open": 44800,
+      "chg_pct": -1.22,
+      "vol_ratio": 0.4,
+      "rsi": 51.7,
+      "rise_from_bottom": 251.2,
+      "ma20": 41480,
+      "ma60": 49028,
+      "ma120": 43315,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "290550",
+      "name": "디케이티",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 28850,
+      "open": 29900,
+      "chg_pct": -2.7,
+      "vol_ratio": 0.4,
+      "rsi": 47.2,
+      "rise_from_bottom": 333.2,
+      "ma20": 31738,
+      "ma60": 26627,
+      "ma120": 22633,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "036710",
+      "name": "심텍홀딩스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 7440,
+      "open": 7320,
+      "chg_pct": 0.81,
+      "vol_ratio": 0.4,
+      "rsi": 63.0,
+      "rise_from_bottom": 266.5,
+      "ma20": 6982,
+      "ma60": 5253,
+      "ma120": 4507,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "091580",
+      "name": "상신이디피",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 22200,
+      "open": 22700,
+      "chg_pct": -2.42,
+      "vol_ratio": 0.4,
+      "rsi": 53.0,
+      "rise_from_bottom": 101.3,
+      "ma20": 20407,
+      "ma60": 22494,
+      "ma120": 19935,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "488280",
+      "name": "에스투더블유",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 17290,
+      "open": 17680,
+      "chg_pct": -2.65,
+      "vol_ratio": 0.4,
+      "rsi": 65.1,
+      "rise_from_bottom": 126.0,
+      "ma20": 13368,
+      "ma60": 12262,
+      "ma120": 11518,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "396300",
+      "name": "HT로보틱스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 6130,
+      "open": 6350,
+      "chg_pct": -3.31,
+      "vol_ratio": 0.4,
+      "rsi": 44.3,
+      "rise_from_bottom": 170.0,
+      "ma20": 6467,
+      "ma60": 7002,
+      "ma120": 5542,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "048910",
+      "name": "대원미디어",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 8070,
+      "open": 8220,
+      "chg_pct": -1.82,
+      "vol_ratio": 0.4,
+      "rsi": 54.4,
+      "rise_from_bottom": 112.4,
+      "ma20": 7723,
+      "ma60": 7736,
+      "ma120": 6509,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "044340",
+      "name": "위닉스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3010,
+      "open": 2985,
+      "chg_pct": 0.84,
+      "vol_ratio": 0.4,
+      "rsi": 71.8,
+      "rise_from_bottom": 39.7,
+      "ma20": 2699,
+      "ma60": 2592,
+      "ma120": 3251,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "278650",
+      "name": "HLB바이오스텝",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3070,
+      "open": 3020,
+      "chg_pct": 3.54,
+      "vol_ratio": 0.4,
+      "rsi": 40.6,
+      "rise_from_bottom": 104.7,
+      "ma20": 3138,
+      "ma60": 4227,
+      "ma120": 3267,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "084870",
+      "name": "TBH글로벌",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 2295,
+      "open": 2215,
+      "chg_pct": 2.46,
+      "vol_ratio": 0.4,
+      "rsi": 57.3,
+      "rise_from_bottom": 113.9,
+      "ma20": 2208,
+      "ma60": 2213,
+      "ma120": 2153,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "027040",
+      "name": "서울전자통신",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3095,
+      "open": 3310,
+      "chg_pct": -0.64,
+      "vol_ratio": 0.4,
+      "rsi": 72.2,
+      "rise_from_bottom": 232.8,
+      "ma20": 2394,
+      "ma60": 1990,
+      "ma120": 1934,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "237820",
+      "name": "플레이디",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2670,
+      "open": 2645,
+      "chg_pct": 1.52,
+      "vol_ratio": 0.4,
+      "rsi": 74.3,
+      "rise_from_bottom": 43.9,
+      "ma20": 2369,
+      "ma60": 2220,
+      "ma120": 2400,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "218410",
+      "name": "RFHIC",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 80900,
+      "open": 80500,
+      "chg_pct": -0.12,
+      "vol_ratio": 0.3,
+      "rsi": 65.2,
+      "rise_from_bottom": 164.8,
+      "ma20": 69310,
+      "ma60": 58082,
+      "ma120": 53986,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "131290",
+      "name": "티에스이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 182300,
+      "open": 189200,
+      "chg_pct": -3.7,
+      "vol_ratio": 0.3,
+      "rsi": 48.4,
+      "rise_from_bottom": 248.6,
+      "ma20": 171815,
+      "ma60": 225835,
+      "ma120": 231936,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "006340",
+      "name": "대원전선",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 11030,
+      "open": 11090,
+      "chg_pct": -0.99,
+      "vol_ratio": 0.3,
+      "rsi": 58.8,
+      "rise_from_bottom": 221.1,
+      "ma20": 9909,
+      "ma60": 10220,
+      "ma120": 11581,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "356680",
+      "name": "엑스게이트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 29700,
+      "open": 29100,
+      "chg_pct": 2.59,
+      "vol_ratio": 0.3,
+      "rsi": 63.1,
+      "rise_from_bottom": 386.9,
+      "ma20": 24146,
+      "ma60": 18429,
+      "ma120": 15402,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "317400",
+      "name": "자이에스앤디",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 6860,
+      "open": 6830,
+      "chg_pct": -1.72,
+      "vol_ratio": 0.3,
+      "rsi": 46.7,
+      "rise_from_bottom": 113.7,
+      "ma20": 6882,
+      "ma60": 7733,
+      "ma120": 7881,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "051160",
+      "name": "지어소프트",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 18210,
+      "open": 18560,
+      "chg_pct": -0.98,
+      "vol_ratio": 0.3,
+      "rsi": 64.6,
+      "rise_from_bottom": 190.4,
+      "ma20": 16878,
+      "ma60": 14538,
+      "ma120": 11717,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "452450",
+      "name": "피아이이",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5250,
+      "open": 5240,
+      "chg_pct": -2.78,
+      "vol_ratio": 0.3,
+      "rsi": 57.7,
+      "rise_from_bottom": 189.3,
+      "ma20": 4834,
+      "ma60": 4745,
+      "ma120": 4133,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "261780",
+      "name": "아리바이오랩",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4745,
+      "open": 4650,
+      "chg_pct": 0.96,
+      "vol_ratio": 0.3,
+      "rsi": 57.8,
+      "rise_from_bottom": 160.1,
+      "ma20": 4166,
+      "ma60": 4006,
+      "ma120": 3324,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "0015N0",
+      "name": "아로마티카",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 9390,
+      "open": 9190,
+      "chg_pct": 2.74,
+      "vol_ratio": 0.3,
+      "rsi": 56.6,
+      "rise_from_bottom": 108.7,
+      "ma20": 8686,
+      "ma60": 8648,
+      "ma120": 8275,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "052860",
+      "name": "아이앤씨",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 6620,
+      "open": 6510,
+      "chg_pct": -0.3,
+      "vol_ratio": 0.3,
+      "rsi": 56.5,
+      "rise_from_bottom": 196.2,
+      "ma20": 6240,
+      "ma60": 6554,
+      "ma120": 5835,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "123010",
+      "name": "MSDI",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3155,
+      "open": 3205,
+      "chg_pct": -1.71,
+      "vol_ratio": 0.3,
+      "rsi": 53.0,
+      "rise_from_bottom": 141.9,
+      "ma20": 2784,
+      "ma60": 3396,
+      "ma120": 3018,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "232830",
+      "name": "아이티센피엔에스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3000,
+      "open": 2960,
+      "chg_pct": 1.35,
+      "vol_ratio": 0.3,
+      "rsi": 55.2,
+      "rise_from_bottom": 147.7,
+      "ma20": 2768,
+      "ma60": 2488,
+      "ma120": 2140,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "203450",
+      "name": "유니온바이오메트릭스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2865,
+      "open": 2835,
+      "chg_pct": 2.5,
+      "vol_ratio": 0.3,
+      "rsi": 74.8,
+      "rise_from_bottom": 32.9,
+      "ma20": 2576,
+      "ma60": 2612,
+      "ma120": 2589,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "098660",
+      "name": "에스티오",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1824,
+      "open": 1812,
+      "chg_pct": 0.94,
+      "vol_ratio": 0.3,
+      "rsi": 70.9,
+      "rise_from_bottom": 53.3,
+      "ma20": 1582,
+      "ma60": 1599,
+      "ma120": 1612,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "030530",
+      "name": "원익홀딩스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 29950,
+      "open": 30900,
+      "chg_pct": -3.23,
+      "vol_ratio": 0.2,
+      "rsi": 49.0,
+      "rise_from_bottom": 126.7,
+      "ma20": 30580,
+      "ma60": 28773,
+      "ma120": 24186,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "121440",
+      "name": "골프존홀딩스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 8710,
+      "open": 8720,
+      "chg_pct": -1.69,
+      "vol_ratio": 0.2,
+      "rsi": 51.1,
+      "rise_from_bottom": 113.0,
+      "ma20": 8684,
+      "ma60": 8313,
+      "ma120": 7693,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "069510",
+      "name": "에스텍",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 28500,
+      "open": 27850,
+      "chg_pct": 0.71,
+      "vol_ratio": 0.2,
+      "rsi": 77.2,
+      "rise_from_bottom": 154.0,
+      "ma20": 26075,
+      "ma60": 19273,
+      "ma120": 15896,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "206640",
+      "name": "바디텍메드",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 11290,
+      "open": 11480,
+      "chg_pct": -0.35,
+      "vol_ratio": 0.2,
+      "rsi": 71.5,
+      "rise_from_bottom": 41.5,
+      "ma20": 10552,
+      "ma60": 9614,
+      "ma120": 10074,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "232680",
+      "name": "라온로보틱스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 14880,
+      "open": 15600,
+      "chg_pct": -4.37,
+      "vol_ratio": 0.2,
+      "rsi": 54.8,
+      "rise_from_bottom": 111.4,
+      "ma20": 14826,
+      "ma60": 12089,
+      "ma120": 10671,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "158430",
+      "name": "아톤",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 8020,
+      "open": 7770,
+      "chg_pct": 3.75,
+      "vol_ratio": 0.2,
+      "rsi": 58.1,
+      "rise_from_bottom": 143.0,
+      "ma20": 7066,
+      "ma60": 5803,
+      "ma120": 5101,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "115500",
+      "name": "케이씨에스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 12880,
+      "open": 12900,
+      "chg_pct": 0.08,
+      "vol_ratio": 0.2,
+      "rsi": 57.0,
+      "rise_from_bottom": 110.5,
+      "ma20": 11666,
+      "ma60": 10105,
+      "ma120": 9408,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "150900",
+      "name": "파수AI",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 11000,
+      "open": 10640,
+      "chg_pct": 3.38,
+      "vol_ratio": 0.2,
+      "rsi": 62.8,
+      "rise_from_bottom": 303.7,
+      "ma20": 9360,
+      "ma60": 6099,
+      "ma120": 4794,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "012200",
+      "name": "계양전기",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 3010,
+      "open": 3040,
+      "chg_pct": -0.99,
+      "vol_ratio": 0.2,
+      "rsi": 55.6,
+      "rise_from_bottom": 112.3,
+      "ma20": 2884,
+      "ma60": 2798,
+      "ma120": 3404,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "001210",
+      "name": "금호전기",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 6720,
+      "open": 6790,
+      "chg_pct": -1.61,
+      "vol_ratio": 0.2,
+      "rsi": 46.6,
+      "rise_from_bottom": 189.0,
+      "ma20": 6670,
+      "ma60": 7703,
+      "ma120": 7433,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "412350",
+      "name": "레이저쎌",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4535,
+      "open": 4560,
+      "chg_pct": -0.55,
+      "vol_ratio": 0.2,
+      "rsi": 51.8,
+      "rise_from_bottom": 188.3,
+      "ma20": 4224,
+      "ma60": 4940,
+      "ma120": 4718,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "465480",
+      "name": "인스피언",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5240,
+      "open": 5470,
+      "chg_pct": -3.14,
+      "vol_ratio": 0.2,
+      "rsi": 57.8,
+      "rise_from_bottom": 101.5,
+      "ma20": 4544,
+      "ma60": 3807,
+      "ma120": 3606,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "430690",
+      "name": "한싹",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4770,
+      "open": 4750,
+      "chg_pct": -0.73,
+      "vol_ratio": 0.2,
+      "rsi": 54.7,
+      "rise_from_bottom": 177.0,
+      "ma20": 4542,
+      "ma60": 3590,
+      "ma120": 3011,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "290740",
+      "name": "액트로",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 5070,
+      "open": 5290,
+      "chg_pct": -1.36,
+      "vol_ratio": 0.2,
+      "rsi": 54.4,
+      "rise_from_bottom": 122.9,
+      "ma20": 4906,
+      "ma60": 4891,
+      "ma120": 4747,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "191410",
+      "name": "육일씨엔에쓰",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2905,
+      "open": 2935,
+      "chg_pct": -0.17,
+      "vol_ratio": 0.2,
+      "rsi": 59.9,
+      "rise_from_bottom": 190.2,
+      "ma20": 2796,
+      "ma60": 2089,
+      "ma120": 1785,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "289220",
+      "name": "자이언트스텝",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1713,
+      "open": 1768,
+      "chg_pct": -3.11,
+      "vol_ratio": 0.2,
+      "rsi": 60.5,
+      "rise_from_bottom": 125.1,
+      "ma20": 1445,
+      "ma60": 1198,
+      "ma120": 1177,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "301300",
+      "name": "바이브컴퍼니",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2270,
+      "open": 2230,
+      "chg_pct": -1.3,
+      "vol_ratio": 0.2,
+      "rsi": 55.7,
+      "rise_from_bottom": 151.9,
+      "ma20": 2169,
+      "ma60": 1847,
+      "ma120": 1811,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "250930",
+      "name": "예선테크",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 1112,
+      "open": 1156,
+      "chg_pct": -2.97,
+      "vol_ratio": 0.2,
+      "rsi": 43.5,
+      "rise_from_bottom": 152.2,
+      "ma20": 1243,
+      "ma60": 1154,
+      "ma120": 1430,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "134380",
+      "name": "미원화학",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 12510,
+      "open": 12440,
+      "chg_pct": 0.56,
+      "vol_ratio": 0.1,
+      "rsi": 76.3,
+      "rise_from_bottom": 37.3,
+      "ma20": 12098,
+      "ma60": 11351,
+      "ma120": 10815,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "007680",
+      "name": "대원",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 4025,
+      "open": 3970,
+      "chg_pct": 2.16,
+      "vol_ratio": 0.1,
+      "rsi": 72.6,
+      "rise_from_bottom": 70.6,
+      "ma20": 3491,
+      "ma60": 3094,
+      "ma120": 3311,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "208640",
+      "name": "썸에이지",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 3300,
+      "open": 3400,
+      "chg_pct": -2.37,
+      "vol_ratio": 0.1,
+      "rsi": 79.6,
+      "rise_from_bottom": 0.0,
+      "ma20": 2584,
+      "ma60": 1352,
+      "ma120": 1090,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "457600",
+      "name": "벡트로보틱스",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 2840,
+      "open": 2800,
+      "chg_pct": 1.97,
+      "vol_ratio": 0.1,
+      "rsi": 55.8,
+      "rise_from_bottom": 102.7,
+      "ma20": 2594,
+      "ma60": 2902,
+      "ma120": 3316,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "128540",
+      "name": "에코캡",
+      "market": "코스닥",
+      "grade": "B 중간이상",
+      "close": 983,
+      "open": 1000,
+      "chg_pct": -2.19,
+      "vol_ratio": 0.1,
+      "rsi": 47.1,
+      "rise_from_bottom": 111.4,
+      "ma20": 1012,
+      "ma60": 996,
+      "ma120": 1116,
+      "tags": [
+        "매도주의"
+      ]
+    },
+    {
+      "code": "089860",
+      "name": "롯데렌탈",
+      "market": "코스피",
+      "grade": "B 중간이상",
+      "close": 58200,
+      "open": 58400,
+      "chg_pct": -0.51,
+      "vol_ratio": 0.0,
+      "rsi": 59.7,
+      "rise_from_bottom": 118.4,
+      "ma20": 58365,
+      "ma60": 54705,
+      "ma120": 48103,
+      "tags": [
+        "매도주의"
+      ]
+    }
+  ]
+}
