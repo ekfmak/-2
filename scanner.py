@@ -1,11 +1,12 @@
 import json, time, datetime
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import numpy as np, pandas as pd, FinanceDataReader as fdr
 
 BASE_DIR = Path(__file__).resolve().parent
-CACHE_FILE = BASE_DIR / "logs" / "scan_cache.json"
 OUT_FILE = BASE_DIR / "data.json"
+MAX_WORKERS = 8
 
 def calc_rsi(s, p=14):
     d = s.diff()
@@ -13,7 +14,7 @@ def calc_rsi(s, p=14):
     l = (-d.clip(upper=0)).ewm(alpha=1/p, adjust=False).mean()
     return 100 - (100 / (1 + g / l.replace(0, np.nan)))
 
-def fetch_df(code, start, retries=3):
+def fetch_df(code, start, retries=2):
     for attempt in range(1, retries + 1):
         try:
             df = fdr.DataReader(code, start)
@@ -21,7 +22,7 @@ def fetch_df(code, start, retries=3):
                 return df
         except Exception:
             pass
-        time.sleep(0.8 * attempt)
+        time.sleep(0.3 * attempt)
     return None
 
 def analyze_stock(code, name, market, df):
@@ -83,31 +84,38 @@ def analyze_stock(code, name, market, df):
         "tags": tags,
     }
 
+def process_one(code, name, market, start):
+    df = fetch_df(code, start)
+    return analyze_stock(code, name, market, df)
+
 def main():
-    CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(ZoneInfo("Asia/Seoul"))
     start = (now - datetime.timedelta(days=650)).strftime("%Y-%m-%d")
     krx = fdr.StockListing("KRX")
     krx = krx[krx["Market"].isin(["KOSPI", "KOSDAQ"])]
     krx = krx[~krx["Name"].str.contains("스팩|ETN|ETF|리츠", na=False)]
-    cache = json.loads(CACHE_FILE.read_text(encoding="utf-8")) if CACHE_FILE.exists() else {}
-    items, total = [], len(krx)
-    for i, (_, r) in enumerate(krx.iterrows(), 1):
-        code = str(r["Code"]).zfill(6)
-        name = str(r["Name"])
-        market = "코스피" if r["Market"] == "KOSPI" else "코스닥"
-        if code in cache:
-            it = cache[code]
-        else:
-            df = fetch_df(code, start)
-            it = analyze_stock(code, name, market, df)
-            cache[code] = it
-            time.sleep(0.15)
-        if it:
-            items.append(it)
-        if i % 100 == 0 or i == total:
-            CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
-            print(f"{i}/{total} 처리중 (적중 {len(items)})", flush=True)
+
+    tasks = [
+        (str(r["Code"]).zfill(6), str(r["Name"]), "코스피" if r["Market"] == "KOSPI" else "코스닥")
+        for _, r in krx.iterrows()
+    ]
+    total = len(tasks)
+    items = []
+    done = 0
+
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as ex:
+        futures = [ex.submit(process_one, code, name, market, start) for code, name, market in tasks]
+        for fut in as_completed(futures):
+            done += 1
+            try:
+                it = fut.result()
+                if it:
+                    items.append(it)
+            except Exception:
+                pass
+            if done % 200 == 0 or done == total:
+                print(f"{done}/{total} 처리중 (적중 {len(items)})", flush=True)
+
     items.sort(key=lambda x: (1 if "여름초입" in x["tags"] else 0, x["vol_ratio"]), reverse=True)
     payload = {
         "base_date": now.strftime("%Y-%m-%d"),
