@@ -6,14 +6,15 @@
   <title>이순신 전법 검색기</title>
   <style>
     :root {
-      --bg: #111319;
-      --panel: #1a1d26;
-      --panel-2: #222633;
-      --line: #2d3345;
-      --text: #f1f4f9;
-      --muted: #98a2b5;
-      --gold: #e5b84b;
+      --bg: #0f1117;
+      --panel: #171a23;
+      --panel-2: #1f2430;
+      --line: #2c3344;
+      --text: #eef2f7;
+      --muted: #9aa4b8;
+      --accent: #4f8cff;
       --up: #ff5c6c;
+      --warn: #f5b041;
     }
     * { box-sizing: border-box; }
     body {
@@ -21,323 +22,130 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
       background: var(--bg);
       color: var(--text);
-      padding: 16px;
+      padding: 20px;
     }
-    .wrap { max-width: 520px; margin: 0 auto; }
-
-    /* 상단 헤더 */
-    .header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 8px;
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .top {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 16px;
     }
-    .title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 20px;
-      font-weight: 800;
-      margin: 0;
-      white-space: nowrap;
+    h1 { margin: 0; font-size: 22px; }
+    .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px;
+      background: var(--panel); padding: 12px; border-radius: 12px; border: 1px solid var(--line);
     }
-    .header-right {
-      display: flex;
-      align-items: center;
-      gap: 6px;
+    select, input {
+      background: var(--panel-2); color: var(--text); border: 1px solid var(--line);
+      border-radius: 8px; padding: 8px 10px; font-size: 14px;
     }
-    .date-select, .refresh-btn {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 8px 10px;
-      font-size: 13px;
-      font-weight: 600;
+    input { min-width: 200px; flex: 1; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .chip {
+      border: 1px solid var(--line); background: var(--panel); color: var(--text);
+      border-radius: 999px; padding: 6px 12px; font-size: 13px; cursor: pointer;
     }
-    .refresh-btn {
-      cursor: pointer;
-      padding: 8px 11px;
-      font-size: 14px;
+    .chip.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px;
     }
-    .refresh-btn:hover, .date-select:hover { border-color: var(--gold); }
-    .meta {
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 14px;
-      line-height: 1.45;
-    }
-
-    /* 3줄 필터 버튼 영역 */
-    .filter-row {
-      display: grid;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .row-3 { grid-template-columns: repeat(3, 1fr); }
-    .row-4 { grid-template-columns: repeat(4, 1fr); }
-    .row-2 { grid-template-columns: repeat(2, 1fr); margin-bottom: 16px; }
-
-    .fbtn {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 11px 6px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      text-align: center;
-      white-space: nowrap;
-    }
-    .fbtn.active {
-      border-color: var(--gold);
-      color: var(--gold);
-      background: rgba(229, 184, 75, 0.08);
-    }
-
-    /* 종목 카드 */
-    .list { display: flex; flex-direction: column; gap: 12px; }
     .card {
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 16px;
+      background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px;
+      display: flex; flex-direction: column; gap: 10px;
     }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 10px;
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .name { font-size: 16px; font-weight: 700; }
+    .code { color: var(--muted); font-size: 13px; font-weight: 400; }
+    .badge {
+      font-size: 12px; padding: 3px 8px; border-radius: 999px; font-weight: 600; white-space: nowrap;
     }
-    .name-wrap { display: flex; align-items: baseline; gap: 6px; }
-    .name { font-size: 18px; font-weight: 800; }
-    .code { font-size: 13px; color: var(--muted); }
-    .grade-badge {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--gold);
-      background: rgba(229, 184, 75, 0.14);
-      border: 1px solid rgba(229, 184, 75, 0.35);
-      border-radius: 999px;
-      padding: 4px 10px;
-      white-space: nowrap;
+    .badge-kospi { background: rgba(79,140,255,.18); color: #8ab4ff; border: 1px solid rgba(79,140,255,.35); }
+    .badge-kosdaq { background: rgba(46,204,113,.18); color: #7ae5a8; border: 1px solid rgba(46,204,113,.35); }
+    .grade { font-size: 12px; color: var(--warn); font-weight: 600; }
+    .price-row { display: flex; align-items: baseline; gap: 10px; }
+    .price { font-size: 20px; font-weight: 700; }
+    .chg { font-size: 14px; font-weight: 700; color: var(--up); }
+    .stats {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px;
+      font-size: 13px; color: var(--muted);
     }
-    .grade-badge.b {
-      color: #c7d0e0;
-      background: var(--panel-2);
-      border-color: var(--line);
+    .stats strong { color: var(--text); font-weight: 600; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 11px; padding: 3px 8px; border-radius: 6px;
+      background: var(--panel-2); border: 1px solid var(--line); color: var(--text);
     }
-
-    .price-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 14px;
-      gap: 8px;
-    }
-    .price-left { display: flex; align-items: baseline; gap: 8px; }
-    .price { font-size: 24px; font-weight: 800; }
-    .chg { font-size: 15px; font-weight: 700; color: var(--up); }
-    .market-date { font-size: 13px; color: var(--muted); white-space: nowrap; }
-
-    .grid-stats {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px 16px;
-      font-size: 13px;
-      margin-bottom: 14px;
-    }
-    .stat-line {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 6px;
-    }
-    .stat-label { color: var(--muted); }
-    .stat-val { font-weight: 700; color: var(--text); }
-
-    .links {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
+    .links { display: flex; gap: 8px; margin-top: auto; }
     .links a {
-      text-align: center;
-      text-decoration: none;
+      flex: 1; text-align: center; text-decoration: none; font-size: 13px;
+      padding: 8px; border-radius: 8px; border: 1px solid var(--line); color: var(--text);
       background: var(--panel-2);
-      color: var(--text);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 10px;
-      font-size: 14px;
-      font-weight: 700;
     }
-    .links a:hover { border-color: var(--gold); }
-    .empty {
-      text-align: center;
-      color: var(--muted);
-      padding: 40px 16px;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-    }
+    .links a:hover { border-color: var(--accent); }
+    .empty { color: var(--muted); text-align: center; padding: 40px 16px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="header">
-      <h1 class="title">⚔️ 이순신</h1>
-      <div class="header-right">
-        <select id="dateSelect" class="date-select" title="기준일 선택"></select>
-        <button id="refreshBtn" class="refresh-btn" title="새로고침">↻</button>
+    <div class="top">
+      <div>
+        <h1>⚔️ 이순신 전법 검색기</h1>
+        <div class="meta" id="meta">불러오는 중...</div>
       </div>
     </div>
-    <div class="meta" id="meta">불러오는 중...</div>
 
-    <!-- 1줄차: 전체 / 등급 -->
-    <div class="filter-row row-3" id="row1"></div>
-    <!-- 2줄차: 1순위 / 2순위 / 3순위 / 매도 -->
-    <div class="filter-row row-4" id="row2"></div>
-    <!-- 3줄차: 20일선 재돌파 / 역배열 돌파 -->
-    <div class="filter-row row-2" id="row3"></div>
+    <div class="controls">
+      <select id="dateSelect" title="기준일 선택"></select>
+      <select id="marketSelect" title="시장 필터">
+        <option value="ALL">전체 시장</option>
+        <option value="코스피">코스피</option>
+        <option value="코스닥">코스닥</option>
+      </select>
+      <select id="gradeSelect" title="등급 필터">
+        <option value="ALL">전체 등급</option>
+        <option value="A 완전통과">A 완전통과</option>
+        <option value="B 중간이상">B 중간이상</option>
+      </select>
+      <select id="sortSelect" title="정렬 기준">
+        <option value="score">여름초입 + 거래량순</option>
+        <option value="vol">거래량 배율순</option>
+        <option value="chg">등락률순</option>
+      </select>
+      <input id="searchInput" type="search" placeholder="종목명 또는 코드 검색 (예: 043710, 코스리거)" />
+    </div>
 
-    <div class="list" id="list"></div>
+    <div class="chips" id="tagChips"></div>
+    <div class="grid" id="grid"></div>
   </div>
 
   <script>
-    let rawData = { base_date: "", updated_at: "", scanned_count: 0, items: [] };
-    let activeFilter = "ALL";
+    const TAG_LIST = ["전체", "여름초입", "주봉돌파", "120선돌파", "매도주의"];
+    let currentData = null;
+    let activeTag = "전체";
 
     const fmt = (n) => Number(n || 0).toLocaleString("ko-KR");
-    const shortDate = (d) => (d && d.length >= 10 ? d.slice(5, 10).replace("-", "/") : d || "");
-    const signalDate = (d) => (d && d.length >= 10 ? d.slice(5, 10) : d || "");
 
-    // 항목별 1~3순위 / 매도 / 20일선 재돌파 / 역배열 돌파 판별
-    function matchFilter(it, key) {
-      const tags = it.tags || [];
-      const close = Number(it.close || 0);
-      const open = Number(it.open || 0);
-      const ma20 = Number(it.ma20 || 0);
-      const ma60 = Number(it.ma60 || 0);
-      const ma120 = Number(it.ma120 || 0);
-
-      switch (key) {
-        case "ALL": return true;
-        case "GRADE_A": return it.grade === "A 완전통과";
-        case "GRADE_B": return it.grade === "B 중간이상";
-        case "P1": return tags.includes("여름초입");
-        case "P2": return tags.includes("주봉돌파");
-        case "P3": return tags.includes("120선돌파");
-        case "SELL": return tags.includes("매도주의");
-        case "MA20_RE": return ma20 > 0 && open <= ma20 && close > ma20;
-        case "REV_BREAK": return ma20 > 0 && ma60 > 0 && ma120 > 0 && ma20 < ma60 && ma60 < ma120 && close > ma20;
-        default: return true;
-      }
+    async function loadData(path = "./data.json") {
+      const res = await fetch(`${path}?t=${Date.now()}`);
+      currentData = await res.json();
+      setupDateSelect(currentData.base_date);
+      renderChips();
+      renderCards();
     }
 
-    function countOf(key) {
-      return (rawData.items || []).filter(it => matchFilter(it, key)).length;
+    function setupDateSelect(latestDate) {
+      const sel = document.getElementById("dateSelect");
+      const saved = JSON.parse(localStorage.getItem("yss_history_dates") || "[]");
+      const dates = Array.from(new Set([latestDate, ...saved].filter(Boolean))).sort().reverse();
+      localStorage.setItem("yss_history_dates", JSON.stringify(dates.slice(0, 30)));
+      sel.innerHTML = dates.map(d => `<option value="${d}">${d} (최신)</option>`).join("");
+      sel.value = latestDate;
     }
 
-    function setFilter(key) {
-      activeFilter = key;
-      renderFilters();
-      renderList();
-    }
-
-    function renderFilters() {
-      const r1 = [
-        { key: "ALL", label: `전체 ${countOf("ALL")}` },
-        { key: "GRADE_A", label: `A 완전통과 ${countOf("GRADE_A")}` },
-        { key: "GRADE_B", label: `B 중간이상 ${countOf("GRADE_B")}` },
-      ];
-      const r2 = [
-        { key: "P1", label: `1순위 ${countOf("P1")}` },
-        { key: "P2", label: `2순위 ${countOf("P2")}` },
-        { key: "P3", label: `3순위 ${countOf("P3")}` },
-        { key: "SELL", label: `매도 ${countOf("SELL")}` },
-      ];
-      const r3 = [
-        { key: "MA20_RE", label: `20일선 재돌파 ${countOf("MA20_RE")}` },
-        { key: "REV_BREAK", label: `역배열 돌파 ${countOf("REV_BREAK")}` },
-      ];
-
-      const makeBtns = (arr) => arr.map(b =>
-        `<button class="fbtn ${activeFilter === b.key ? "active" : ""}" data-key="${b.key}">${b.label}</button>`
-      ).join("");
-
-      document.getElementById("row1").innerHTML = makeBtns(r1);
-      document.getElementById("row2").innerHTML = makeBtns(r2);
-      document.getElementById("row3").innerHTML = makeBtns(r3);
-
-      document.querySelectorAll(".fbtn").forEach(btn => {
-        btn.addEventListener("click", () => setFilter(btn.dataset.key));
-      });
-    }
-
-    function renderList() {
-      const list = (rawData.items || []).filter(it => matchFilter(it, activeFilter));
-      const box = document.getElementById("list");
-      if (!list.length) {
-        box.innerHTML = `<div class="empty">해당 조건의 종목이 없습니다.</div>`;
-        return;
-      }
-
-      const sd = signalDate(rawData.base_date);
-      box.innerHTML = list.map(it => {
-        const sign = Number(it.chg_pct) >= 0 ? "+" : "";
-        const gradeCls = it.grade === "A 완전통과" ? "grade-badge" : "grade-badge b";
-        return `
-          <article class="card">
-            <div class="card-top">
-              <div class="name-wrap">
-                <span class="name">${it.name}</span>
-                <span class="code">${it.code}</span>
-              </div>
-              <span class="${gradeCls}">${it.grade || ""}</span>
-            </div>
-            <div class="price-row">
-              <div class="price-left">
-                <span class="price">${fmt(it.close)}</span>
-                <span class="chg">${sign}${it.chg_pct}%</span>
-              </div>
-              <span class="market-date">${it.market || ""} · 신호 ${sd}</span>
-            </div>
-            <div class="grid-stats">
-              <div class="stat-line"><span class="stat-label">시가</span><span class="stat-val">${fmt(it.open)}</span></div>
-              <div class="stat-line"><span class="stat-label">거래량</span><span class="stat-val">${it.vol_ratio}배</span></div>
-              <div class="stat-line"><span class="stat-label">20 / 60선</span><span class="stat-val">${fmt(it.ma20)} / ${fmt(it.ma60)}</span></div>
-              <div class="stat-line"><span class="stat-label">120선 / RSI</span><span class="stat-val">${fmt(it.ma120)} / ${it.rsi}</span></div>
-              <div class="stat-line"><span class="stat-label">저점 대비</span><span class="stat-val">+${it.rise_from_bottom}%</span></div>
-              <div class="stat-line"><span class="stat-label">태그</span><span class="stat-val">${(it.tags || []).join("·")}</span></div>
-            </div>
-            <div class="links">
-              <a href="https://finance.naver.com/item/main.naver?code=${it.code}" target="_blank" rel="noopener">네이버 차트</a>
-              <a href="https://m.stock.daum.net/m/stocks/K${it.code}" target="_blank" rel="noopener">다음 증권</a>
-            </div>
-          </article>
-        `;
-      }).join("");
-    }
-
-    async function loadData() {
-      const res = await fetch(`./data.json?t=${Date.now()}`);
-      rawData = await res.json();
-
-      document.getElementById("dateSelect").innerHTML =
-        `<option value="${rawData.base_date}">${shortDate(rawData.base_date)} (최신)</option>`;
-      document.getElementById("meta").textContent =
-        `기준일 ${rawData.base_date} · ${fmt(rawData.scanned_count)}종목 검색 · ${rawData.updated_at || ""}`;
-
-      renderFilters();
-      renderList();
-    }
-
-    document.getElementById("refreshBtn").addEventListener("click", loadData);
-    loadData();
-  </script>
-</body>
-</html>
+    function renderChips() {
+      const items = currentData.items || [];
+      const wrap = document.getElementById("tagChips");
+      wrap.innerHTML = TAG_LIST.map(tag => {
+        const count = tag === "전체"
+          ? items.length
+          : items.filter(it => (it.tags || []).includes
