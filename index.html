@@ -148,4 +148,96 @@
       wrap.innerHTML = TAG_LIST.map(tag => {
         const count = tag === "전체"
           ? items.length
-          : items.filter(it => (it.tags || []).includes
+          : items.filter(it => (it.tags || []).includes(tag)).length;
+        const active = activeTag === tag ? "active" : "";
+        return `<button class="chip ${active}" data-tag="${tag}">${tag} ${count}</button>`;
+      }).join("");
+      wrap.querySelectorAll(".chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeTag = btn.dataset.tag;
+          renderChips();
+          renderCards();
+        });
+      });
+    }
+
+    function renderCards() {
+      const market = document.getElementById("marketSelect").value;
+      const grade = document.getElementById("gradeSelect").value;
+      const sort = document.getElementById("sortSelect").value;
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      document.getElementById("meta").textContent =
+        `기준일 ${currentData.base_date} · ${fmt(currentData.scanned_count)}종목 검색 · ${currentData.updated_at || ""}`;
+
+      let list = (currentData.items || []).filter(it => {
+        if (market !== "ALL" && it.market !== market) return false;
+        if (grade !== "ALL" && it.grade !== grade) return false;
+        if (activeTag !== "전체" && !(it.tags || []).includes(activeTag)) return false;
+        if (q) {
+          const hit = String(it.name || "").toLowerCase().includes(q) || String(it.code || "").toLowerCase().includes(q);
+          if (!hit) return false;
+        }
+        return true;
+      });
+
+      if (sort === "vol") {
+        list.sort((a, b) => (b.vol_ratio || 0) - (a.vol_ratio || 0));
+      } else if (sort === "chg") {
+        list.sort((a, b) => (b.chg_pct || 0) - (a.chg_pct || 0));
+      } else {
+        list.sort((a, b) => {
+          const sa = (a.tags || []).includes("여름초입") ? 1 : 0;
+          const sb = (b.tags || []).includes("여름초입") ? 1 : 0;
+          return (sb - sa) || ((b.vol_ratio || 0) - (a.vol_ratio || 0));
+        });
+      }
+
+      const grid = document.getElementById("grid");
+      if (!list.length) {
+        grid.innerHTML = `<div class="empty">조건에 맞는 종목이 없습니다.</div>`;
+        return;
+      }
+
+      grid.innerHTML = list.map(it => {
+        const badgeClass = it.market === "코스피" ? "badge-kospi" : "badge-kosdaq";
+        const sign = Number(it.chg_pct) >= 0 ? "+" : "";
+        const tagsHtml = (it.tags || []).map(t => `<span class="tag">${t}</span>`).join("");
+        return `
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <div class="name">${it.name} <span class="code">(${it.code})</span></div>
+                <div class="grade">${it.grade || ""}</div>
+              </div>
+              <span class="badge ${badgeClass}">${it.market || ""}</span>
+            </div>
+            <div class="price-row">
+              <span class="price">${fmt(it.close)}원</span>
+              <span class="chg">${sign}${it.chg_pct}%</span>
+            </div>
+            <div class="stats">
+              <div>거래량: <strong>${it.vol_ratio}배</strong></div>
+              <div>RSI: <strong>${it.rsi}</strong></div>
+              <div>20/60선: <strong>${fmt(it.ma20)} / ${fmt(it.ma60)}</strong></div>
+              <div>120선/저점대비: <strong>${fmt(it.ma120)} / ${it.rise_from_bottom}%</strong></div>
+            </div>
+            <div class="tags">${tagsHtml}</div>
+            <div class="links">
+              <a href="https://finance.naver.com/item/main.naver?code=${it.code}" target="_blank" rel="noopener">네이버 차트</a>
+              <a href="https://m.stock.daum.net/m/stocks/K${it.code}" target="_blank" rel="noopener">다음 증권</a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    ["marketSelect", "gradeSelect", "sortSelect"].forEach(id => {
+      document.getElementById(id).addEventListener("change", renderCards);
+    });
+    document.getElementById("searchInput").addEventListener("input", renderCards);
+
+    loadData();
+  </script>
+</body>
+</html>
